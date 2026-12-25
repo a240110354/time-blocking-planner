@@ -179,6 +179,18 @@ a:hover { color: var(--accent); }
   max-width: 1160px;
   margin: 0 auto;
 }
+/* First-screen fit (P4): on desktop the whole tool loop — inputs, start button,
+   result, its adjusting controls and the export row — stays inside one screen.
+   A part taller than the frame scrolls inside itself instead of pushing the
+   export row below the fold; auto margins centre the parts when there is room. */
+@media (min-width: 46rem) {
+  .ss-hero-tool .ss-tool { max-block-size: calc(100svh - var(--ss-first-screen-top, 11rem)); }
+  .ss-hero-tool .ss-tool > .ss-tool-body { min-block-size: 0; }
+  .ss-hero-tool .ss-tool-body > .ss-tool-part { justify-content: flex-start; overflow-y: auto; }
+  .ss-hero-tool .ss-tool-body > .ss-tool-part > * { flex-shrink: 0; }
+  .ss-hero-tool .ss-tool-body > .ss-tool-part > :first-child { margin-block-start: auto; }
+  .ss-hero-tool .ss-tool-body > .ss-tool-part > :last-child { margin-block-end: auto; }
+}
 .ss-tool-body { display: grid; grid-template-columns: 320px minmax(0, 1fr); }
 .ss-tool-part { padding: 20px 22px 22px; min-width: 0; }
 .ss-tool-part + .ss-tool-part { border-left: 1px solid var(--hour-line); }

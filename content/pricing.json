@@ -1,5 +1,5 @@
 {
-  "title": "Plans & Pricing – Time Blocking Planner",
+  "title": "Plans & Pricing – Time Blocking Planner Pro",
   "description": "The planner is free. Pro adds cloud sync, 100 saved plans and the full template library; a one-time Template Pack buys 40+ printable templates forever.",
   "h1": "Plans & Pricing",
   "heroText": "For people who plan their weeks with time blocks and want the planner to keep up. The core planner is free for the whole job; the paid plans add sync, a bigger plan library and the full template shelf.",
@@ -100,14 +100,13 @@
             "recordKey": "support-row",
             "observedAt": "2026-12-25"
           }
-        ],
-        "lastCheckedAt": "2026-12-25"
+        ]
       }
     },
     {
       "id": "trust",
       "title": "Payments",
-      "body": "Checkout is hosted and verified: major cards, Google Pay and Apple Pay."
+      "body": "The free planner never asks for a card — checkout only appears when you choose a paid plan, and the charge, currency and billing period are shown on that checkout page before you confirm anything."
     }
   ],
   "faq": [

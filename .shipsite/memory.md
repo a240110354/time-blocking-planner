@@ -20,4 +20,5 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-25 · 本站免费额度以 plans_catalog 与 backend-contract 为准：免费档完整工具 + 本机最多 3 套保存计划 + 3 个入门模板（Pro 100 套并云同步，Template Pack $9 一次性买 40+ 模板 PDF）；首页、定价、/api/pay/plan 三处数字一致。2025-12-25 的「免费零保存」旧条目与计划相悖，以计划为准。 — why: backend-contract.md（free capped 3 / pro 100，本地最多 3）与 content/home.json、content/pricing.json、plans_catalog 种子（free 3, pro 100, template_pack 3）四处互证一致；QA 按事实一致性阻断，数字必须同源。 (from run_ab44394d-70c)
 - 2026-12-25 · 本站免费层是无注册无水印的浏览器工具、零保存计划；保存计划额度只属于付费档（Pro 100 套、Template Pack 3 套），任何页面不得把保存计划写给免费访客。 — why: 站点事实表是全站唯一数值来源；QA 以事实一致性阻断上线。 (from run_c0b443d7-3b0-design)

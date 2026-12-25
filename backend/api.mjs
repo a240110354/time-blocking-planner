@@ -455,9 +455,9 @@ async function handleContact(request, env) {
   } catch {
     return json({ error: "invalid_input" }, 400);
   }
-  const name = typeof body && body.name === "string" ? body.name.trim().slice(0, 200) : "";
-  const email = typeof body && body.email === "string" ? body.email.trim() : "";
-  const message = typeof body && body.message === "string" ? body.message.trim() : "";
+  const name = typeof body?.name === "string" ? body.name.trim().slice(0, 200) : "";
+  const email = typeof body?.email === "string" ? body.email.trim() : "";
+  const message = typeof body?.message === "string" ? body.message.trim() : "";
   if (!email || email.length > 320 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return json({ error: "invalid_input" }, 400);
   }

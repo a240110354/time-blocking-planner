@@ -30,7 +30,7 @@ import { fill, type UiStrings } from "@/lib/ui-strings";
 
 const GUTTER = 66; // time-label column, px
 const HEAD = 36; // day-header row, px
-const ROW_H = 44; // one hour row, px
+const ROW_H = 40; // one hour row, px — dense enough that the grid, its chips and the export row share one screen
 const ROWS = (DAY_END - DAY_START) / 60; // 10 hour rows
 const SPAN = DAY_END - DAY_START; // minutes the grid spans
 
