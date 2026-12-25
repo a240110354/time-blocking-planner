@@ -210,6 +210,17 @@
       "copyContractRef": "copy:fead138c2f40c8b9770ff6850c4d3694c3992a2794fe870faccb1e7c426293ec",
       "verdict": "not_applicable",
       "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/time-blocking-guide/",
+      "contentKey": "time-blocking-guide",
+      "role": "guide",
+      "title": "How to Time Block: Step-by-Step Guide for Beginners",
+      "description": "Learn how to time block step by step: list tasks, estimate durations, build your time block schedule on a weekly grid, and print your first plan with the free planner.",
+      "index": true,
+      "navLabel": "Time Blocking Guide",
+      "lastModified": "2026-12-25",
+      "canonical": "/time-blocking-guide/"
     }
   ],
   "nav": [
@@ -220,6 +231,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Time Blocking Guide",
+      "href": "/time-blocking-guide/"
     }
   ],
   "navGroups": [],

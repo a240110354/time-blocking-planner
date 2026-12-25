@@ -54,7 +54,7 @@
   "faq": [
     {
       "question": "What is time blocking, exactly?",
-      "answer": "Time blocking means giving every task its own slot on a calendar-style grid, so the day is a plan instead of a to-do list. Cal Newport, who writes about deep work, plans his week this way. This planner does the same job in the browser: you decide what gets which hour, then print or export the plan. More on the method: [Cal Newport's Wikipedia page](https://en.wikipedia.org/wiki/Cal_Newport)."
+      "answer": "Time blocking means giving every task its own slot on a calendar-style grid, so the day is a plan instead of a to-do list. Cal Newport, who writes about deep work, plans his week this way. This planner does the same job in the browser: you decide what gets which hour, then print or export the plan. More on the method: [Cal Newport's Wikipedia page](https://en.wikipedia.org/wiki/Cal_Newport). If you are starting from scratch, the [step-by-step guide](/time-blocking-guide/) walks through the method in order."
     },
     {
       "question": "How is time boxing different from time blocking?",
