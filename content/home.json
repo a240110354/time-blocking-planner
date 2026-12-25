@@ -19,7 +19,7 @@
     {
       "id": "how-it-works",
       "title": "How the planner works",
-      "body": "Every step happens on the grid at the top of this page, the same grid your plan prints from.",
+      "body": "Every step happens on the grid at the top of this page, the same grid your plan prints from. It is the same idea behind any good time blocking planner: give each task a coloured block, put the block on a real grid line, and let the empty space show you what will not fit.",
       "steps": [
         {
           "title": "List the week's tasks",
@@ -142,5 +142,6 @@
         ]
       }
     ]
-  }
+  },
+  "lastUpdated": "2026-12-25"
 }

@@ -36,6 +36,14 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             return (
               <Section key={section.id} id={section.id} title={section.title}>
                 <Prose text={section.body} />
+                <img
+                  src="/images/week-blocks.png"
+                  alt="Coloured rounded blocks arranged along faint grid lines"
+                  width={800}
+                  height={450}
+                  className="section-media"
+                  loading="lazy"
+                />
                 <Points
                   ordered
                   items={(section.steps ?? []).map((st) => {

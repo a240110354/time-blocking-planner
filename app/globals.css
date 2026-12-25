@@ -489,3 +489,15 @@ a:hover { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Section media: soft illustration panel, same radius family as the task blocks */
+.section-media {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  margin: 18px 0 4px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}

@@ -332,20 +332,6 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
           )}
           <p className="ss-hint">{strings.addTaskHint}</p>
 
-          {tasks.length > 0 && (
-            <ul className="task-list" aria-label={strings.tasksTitle}>
-              {tasks.map((t) => (
-                <li key={t.id}>
-                  <span className={`dot dot-${t.colour}`} aria-hidden="true" />
-                  <span className="task-name">
-                    <span className="task-title">{t.name}</span> · {formatDur(t.dur)}
-                  </span>
-
-                </li>
-              ))}
-            </ul>
-          )}
-
           {/* ---- More options: everything the plan needs beyond the core loop ---- */}
           <details className="ss-tool-more">
             <summary>{strings.moreOptions}</summary>
