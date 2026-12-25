@@ -1,0 +1,29 @@
+{
+  "title": "Privacy Policy – Time Blocking Planner",
+  "description": "What the Time Blocking Planner stores: your plan data stays in your browser unless you save it to an account, and the site runs no ad or tracking cookies.",
+  "h1": "Privacy Policy",
+  "heroText": "Short version: your plans stay on your device unless you save them to a Pro account, and this site runs no ads and no tracking cookies.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "tool-data",
+      "title": "What the tool processes",
+      "body": "Everything you enter in the planner — task names, durations, colours, grid positions — is processed in your own browser and stays on your device. It is not uploaded while you plan, print or export, and it is kept only for the request unless you choose to save it. Saved free plans live in this browser's local storage; clearing your browser data removes them."
+    },
+    {
+      "id": "account-data",
+      "title": "Accounts and payments",
+      "body": "If you sign in for Pro, the site keeps your account email so your synced plans can follow you between devices, plus the synced plan data itself. Payments go through a hosted checkout; the site never sees your card details, only the payment provider's record that a plan is paid. You can ask for your account data to be deleted any time through the [contact form](/contact/)."
+    },
+    {
+      "id": "no-tracking",
+      "title": "No ads, no tracking",
+      "body": "The site sets no advertising or tracking cookies. Cookies are used only where strictly needed — a signed-in session. The [cookie policy](/cookies/) lists them."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy"
+  }
+}

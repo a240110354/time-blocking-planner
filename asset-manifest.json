@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/entities/price-row.svg",
+    "/images/entities/plans-row.svg",
+    "/images/entities/sync-row.svg",
+    "/images/entities/templates-row.svg",
+    "/images/entities/account-row.svg",
+    "/images/entities/support-row.svg"
+  ],
+  "missing": []
+}

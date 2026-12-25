@@ -1,0 +1,29 @@
+{
+  "title": "Terms of Service – Time Blocking Planner",
+  "description": "The terms for using the Time Blocking Planner: free use, Pro subscriptions, the one-time Template Pack, and acceptable use.",
+  "h1": "Terms of Service",
+  "heroText": "The planner is provided as a free online tool; paid plans add sync, plan storage and templates. These terms cover both.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "Time Blocking Planner is an independent site, run by its owner, not affiliated with any of the planning apps or brands it may mention by name. The planner is offered as is: it helps you lay out a schedule, and you are responsible for checking the plan it helps you make before you rely on it. The core planner is free; no feature of the core planner is withheld behind payment."
+    },
+    {
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "Pro is a subscription at $6 monthly or $59 yearly, renewing at the same price until cancelled; you can cancel anytime and keep access to the end of the paid period. The Template Pack is a one-time purchase of printable template PDFs, yours to keep. Refund terms are on the [refund policy](/refund/) page. Applicable tax, where it applies, is shown at checkout."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the planner for your own schedules. Do not try to break the site, its accounts or its payment flow, and do not resell the Template Pack files as your own product. Questions about these terms go through the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service"
+  }
+}

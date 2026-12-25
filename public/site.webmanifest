@@ -1,0 +1,16 @@
+{
+  "name": "Time Blocking Planner",
+  "short_name": "Time Blocking Planner",
+  "description": "Plan your week with free time blocks in your browser: drag tasks onto a weekly grid, print it or export as PDF. No account, no watermark.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f6f4ee",
+  "theme_color": "#f6f4ee",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

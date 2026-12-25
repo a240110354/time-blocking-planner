@@ -1,0 +1,24 @@
+{
+  "title": "Cookie Policy – Time Blocking Planner",
+  "description": "The only cookies this site sets are the essential ones for a signed-in session. No advertising or tracking cookies.",
+  "h1": "Cookie Policy",
+  "heroText": "This site sets no advertising or tracking cookies. One essential cookie keeps you signed in if you have a Pro account.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "essential-cookies",
+      "title": "Essential cookies only",
+      "body": "When you sign in, the site sets a session cookie so your account stays recognised between page loads. Without it, a paid plan could not stay active as you move around the site. You can decline or delete it in your browser; the planner keeps working, but a signed-in session will not persist."
+    },
+    {
+      "id": "no-consent-banner",
+      "title": "Why there is no consent banner",
+      "body": "Consent banners exist to ask permission for advertising and tracking cookies. This site sets none of those, so there is nothing to consent to — the [privacy policy](/privacy/) describes everything the site stores, including what stays in your own browser."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Policy"
+  }
+}

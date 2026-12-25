@@ -1,0 +1,42 @@
+{
+  "title": "Contact Time Blocking Planner",
+  "description": "Write to Time Blocking Planner: report a wrong result, ask a billing question, or request deletion of your account data.",
+  "h1": "Contact",
+  "heroText": "This site is run independently by its owner, and every message on this page is read by a person. Write through the form below.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Each kind of message is easier to answer with the right details included.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the input you gave the planner and the result you expected — for example, the block duration you set and where it landed on the grid."
+        },
+        {
+          "title": "Billing or a paid plan",
+          "body": "Include the plan, the date of the charge and the email on the account, and say what you expected to be charged."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Say which account or data you want deleted. Account deletion removes your synced plans; see the [privacy policy](/privacy/) for what the site keeps."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say the job you were trying to finish. Feature requests that name the job get taken more seriously than ones that name a button."
+        }
+      ]
+    },
+    {
+      "id": "not-handled",
+      "title": "What this site cannot help with",
+      "body": "The site cannot give scheduling or productivity advice about your own week, recover a plan you never saved or exported, or help with other companies' apps. Time-management how-to questions are covered in the planner itself, not by personal reply."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Time Blocking Planner"
+  }
+}

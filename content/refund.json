@@ -1,0 +1,70 @@
+{
+  "title": "Refund Policy – Time Blocking Planner",
+  "description": "How refunds and cancellations work for Time Blocking Planner plans: cancel anytime, keep your files, and how to request a refund.",
+  "h1": "Refunds and cancellations",
+  "heroText": "Time Blocking Planner keeps its paid plans simple: you can cancel a subscription at any time, and this page explains exactly what a cancellation does, when a refund is possible, and what happens to your saved plans and files afterwards.",
+  "ctas": [
+    {
+      "label": "See plans and pricing",
+      "href": "/pricing/",
+      "primary": true
+    },
+    {
+      "label": "Contact us",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancel-a-subscription",
+      "title": "Cancelling a subscription",
+      "body": "You can cancel Pro at any time from your account settings. Cancelling stops all future charges immediately.",
+      "items": [
+        {
+          "title": "You keep access until the period ends",
+          "body": "If you cancel in the middle of a billing month or year, the plan stays active until that period ends. You are never charged again after you cancel."
+        },
+        {
+          "title": "Your exported files stay yours",
+          "body": "Every printable schedule and PDF you exported is yours to keep. After your plan ends, your account returns to Free and your synced plans stay readable in the cloud for 30 days."
+        }
+      ]
+    },
+    {
+      "id": "when-refunds-are-possible",
+      "title": "When a refund is possible",
+      "body": "Subscriptions and one-time purchases are handled a little differently.",
+      "items": [
+        {
+          "title": "Subscriptions",
+          "body": "If a renewal charge caught you off guard, write to us within 14 days of that charge and we will refund it in full. The plan ends with that refund."
+        },
+        {
+          "title": "Template Pack ($9 once)",
+          "body": "The 40-template pack is a one-time purchase with no renewal, so there is nothing to cancel. If the templates do not fit the weekly planner template you had in mind, ask within 14 days and we will refund the $9."
+        }
+      ]
+    },
+    {
+      "id": "how-to-request-a-refund",
+      "title": "How to ask for a refund",
+      "body": "Send us a message through the form on our contact page. Tell us which plan you bought, the date of the charge, and the email address on the account. That is enough for us to find the payment and act on it."
+    },
+    {
+      "id": "what-you-might-lose",
+      "title": "What paid features do",
+      "body": "Pro exists for people who plan week after week: it stores up to 100 saved plans, opens the full template library, and answers with priority email support. The free tool on our home page already covers the core job — build a time block schedule, drag tasks into place, batch repeating work into focus time blocks, and print or export the result. If you only need an hour by hour schedule once, you may not need a plan at all."
+    },
+    {
+      "id": "a-note-on-the-method",
+      "title": "Where the method comes from",
+      "body": "Time blocking, in the form most visitors know it, was popularised by Cal Newport, who plans his whole week in advance on paper and defends long stretches of deep work. This site turns that habit into a printable schedule you can adjust as the week changes. It does not change how the method works: it just removes the redraw work."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy – Time Blocking Planner"
+  }
+}

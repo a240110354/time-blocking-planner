@@ -1,0 +1,146 @@
+{
+  "title": "Time Blocking Planner – Free Online Weekly Planner, No Sign-Up",
+  "description": "A free online time blocking planner: add tasks, drag blocks onto a weekly schedule grid, then print or export as PDF or image. No sign-up, no watermark.",
+  "h1": "Time Blocking Planner",
+  "heroText": "Plan your week with time blocking: add your tasks, drag them onto a weekly schedule grid, and print the result or export it as a PDF or image. Free, no sign-up, no watermark — the planner runs in your browser and nothing you enter is uploaded.",
+  "ctas": [
+    {
+      "label": "Build my weekly schedule",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what Pro adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the planner works",
+      "body": "Three steps, all on this page. Nothing to install and nothing to learn beyond the grid itself.",
+      "steps": [
+        {
+          "title": "List the week's tasks",
+          "body": "Type each task with the time it needs and a colour. A 90-minute report draft, a 30-minute inbox sweep, a two-hour study session — every block gets the duration it deserves instead of a vague checkbox."
+        },
+        {
+          "title": "Drag blocks onto the grid",
+          "body": "Drop each block onto the hour by hour schedule of a single day, or onto the weekly schedule grid when you are planning all seven days at once. Overlaps are visible immediately, so you fix the clash on the grid instead of discovering it on Tuesday."
+        },
+        {
+          "title": "Print it or take it with you",
+          "body": "Export the finished plan as a PDF or an image, or print it straight away. For daily time blocking, switch the same tasks onto the day view and print one day at a time."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What is free — and what Pro adds",
+      "body": "The whole job above is free: no account, no watermark, no export limits. What the free tier keeps on your device is bounded: up to 3 saved plans and 3 starter templates. [Pro](/pricing/) adds cloud sync across devices, 100 saved plans and the full template library of 40+ printable time-block templates."
+    },
+    {
+      "id": "faq",
+      "title": "Questions about time blocking",
+      "body": "Short answers to the questions people bring to a planner like this."
+    },
+    {
+      "id": "start",
+      "title": "Plan this week now",
+      "body": "The grid above is the planner — your first block is a drag away."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is time blocking, exactly?",
+      "answer": "Time blocking means giving every task its own slot on a calendar-style grid, so the day is a plan instead of a to-do list. Cal Newport, who writes about deep work, plans his week this way. This planner does the same job in the browser: you decide what gets which hour, then print or export the plan. More on the method: [Cal Newport's Wikipedia page](https://en.wikipedia.org/wiki/Cal_Newport)."
+    },
+    {
+      "question": "How is time boxing different from time blocking?",
+      "answer": "The two words are often used interchangeably, but time boxing puts a fixed time limit around one task — 'write the outline, 45 minutes, then stop' — while time blocking arranges all your tasks into the week's slots. In practice you use both: block the week first, then treat each block as its own box and stop when its time runs out."
+    },
+    {
+      "question": "Do I need an account to use the planner?",
+      "answer": "No. The planner works the moment the page loads, and no sign-up is asked for at any step. Plans you save stay in this browser on your device, up to 3 of them. If you want your plans to follow you to other devices, that is what the Pro plan adds — see [what the plans include](/pricing/). Details on what the site stores are in the [privacy policy](/privacy/)."
+    },
+    {
+      "question": "How is this different from paid planning apps?",
+      "answer": "The big paid planners sell AI scheduling, calendar integrations and team features, and they charge monthly subscriptions, most around $17–34 per seat ([Sunsama's pricing page](https://www.sunsama.com/pricing), read December 2025). This site does one job: it helps you lay out a week or a day and hand you a printable plan. If that is the job you came for, the free tier already finishes it; [the pricing page](/pricing/) shows what a paid plan would add."
+    },
+    {
+      "question": "Something in the planner looks wrong — what do I do?",
+      "answer": "Write to us through the [contact form](/contact/) and include what you did, what you expected and what you got — for example the block duration you set and where it landed on the grid. Small tools improve fastest from exact reports like that, and every message is read."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Time Blocking Planner",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Web browser",
+        "description": "Free online time blocking planner: build a weekly or daily schedule, drag task blocks onto the grid, and print or export as PDF or image.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "6.00",
+            "priceCurrency": "USD",
+            "category": "monthly subscription"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (yearly)",
+            "price": "59.00",
+            "priceCurrency": "USD",
+            "category": "yearly subscription"
+          },
+          {
+            "@type": "Offer",
+            "name": "Template Pack",
+            "price": "9.00",
+            "priceCurrency": "USD",
+            "category": "one-time purchase"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is time blocking, exactly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Time blocking means giving every task its own slot on a calendar-style grid, so the day is a plan instead of a to-do list."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is time boxing different from time blocking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Time boxing puts a fixed time limit around one task, while time blocking arranges all your tasks into the week's slots."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to use the planner?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The planner works the moment the page loads, and no sign-up is asked for at any step."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
