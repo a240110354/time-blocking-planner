@@ -8,6 +8,13 @@ import type { NativeRouteProps } from "./registry";
 
 type StepLike = { title?: string; body?: string; text?: string };
 
+const UPDATED_FORMAT = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+function formatUpdated(iso: string): string {
+  const date = new Date(`${iso}T00:00:00`);
+  return Number.isNaN(date.getTime()) ? iso : UPDATED_FORMAT.format(date);
+}
+
 /** The home page: the planner itself first, then how it works, what is free,
     the questions, and the way back to the tool. */
 export function HomePage({ route, content, config }: NativeRouteProps) {
@@ -72,6 +79,11 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             </Section>
           );
         })}
+        {content.lastUpdated ? (
+          <p className="last-updated">
+            Last updated <time dateTime={content.lastUpdated}>{formatUpdated(content.lastUpdated)}</time>
+          </p>
+        ) : null}
       </main>
       <SiteFooter config={config} />
     </>

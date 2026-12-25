@@ -122,8 +122,10 @@ export function newId(prefix = "t"): string {
 
 /**
  * The example week: one block teaches each move — a long deep-work block,
- * a colour-coded gym visit, a deliberate overlap on Wednesday, room left
- * free on the weekend. Rendered as a sample (data-shipsite-sample).
+ * The example week: two blocks — a long deep-work block and a colour-coded
+ * gym visit — enough for every move (drag, resize, recolour, export) to have
+ * something to act on, while the week stays readable at a glance. Rendered
+ * as a sample (data-shipsite-sample).
  */
 export function exampleWeek(): Task[] {
   const mk = (name: string, colour: Colour, day: number, start: number, dur: number): Task => ({
@@ -136,15 +138,7 @@ export function exampleWeek(): Task[] {
   });
   return [
     mk("Deep work on report", "pine", 0, 9 * 60, 90),
-    mk("Team sync", "berry", 0, 11 * 60, 30),
-    mk("Deep work on report", "pine", 1, 9 * 60, 120),
     mk("Gym", "berry", 1, 12 * 60, 45),
-    mk("1:1 design review", "ochre", 2, 9 * 60 + 30, 90),
-    mk("Team sync", "berry", 2, 10 * 60, 30), // deliberate overlap
-    mk("Deep work on report", "pine", 3, 8 * 60 + 30, 120),
-    mk("Admin hour", "slate", 3, 16 * 60, 60),
-    mk("Planning next week", "pine", 4, 9 * 60, 60),
-    mk("Gym", "berry", 4, 17 * 60, 60),
   ];
 }
 

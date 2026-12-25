@@ -254,7 +254,14 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
     else if (e.key === "Escape") { setSelected(null); }
   };
 
-  const state = formError || exportError ? "error" : touched && tasks.length > 0 ? "success" : "idle";
+  const state =
+    formError || exportError
+      ? "error"
+      : busyExport !== null
+        ? "working"
+        : touched && tasks.length > 0
+          ? "success"
+          : "idle";
   const errorCode = formError ? "name_or_slot" : exportError ? "export_failed" : undefined;
 
   return (
@@ -345,6 +352,14 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
             <button type="button" className="link-example" onClick={loadExample}>
               {strings.exampleWeek}
             </button>
+            <div className="fold-row">
+              <button type="button" className="ss-secondary" onClick={() => printPlanner()}>
+                {strings.print}
+              </button>
+              <button type="button" className="ss-secondary" onClick={clearSchedule}>
+                {strings.clearSchedule}
+              </button>
+            </div>
             <label className="fold-check">
               <input type="checkbox" checked={clock24} onChange={toggleClock} />
               <span>{strings.clock24}</span>
@@ -524,17 +539,11 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
 
       {/* ---- Export row ---- */}
       <div className="export-row">
-        <button type="button" className="ss-secondary" aria-busy={busyExport === "png"} disabled={busyExport !== null} onClick={() => doExport("png")}>
+        <button type="button" className="ss-secondary" data-shipsite-export="png" aria-busy={busyExport === "png"} disabled={busyExport !== null} onClick={() => doExport("png")}>
           {strings.exportPng}
         </button>
-        <button type="button" className="ss-secondary" aria-busy={busyExport === "pdf"} disabled={busyExport !== null} onClick={() => doExport("pdf")}>
+        <button type="button" className="ss-secondary" data-shipsite-export="pdf" aria-busy={busyExport === "pdf"} disabled={busyExport !== null} onClick={() => doExport("pdf")}>
           {strings.exportPdf}
-        </button>
-        <button type="button" className="ss-secondary" onClick={() => printPlanner()}>
-          {strings.print}
-        </button>
-        <button type="button" className="ss-secondary" onClick={clearSchedule}>
-          {strings.clearSchedule}
         </button>
         {undoTasks && (
           <button type="button" className="ss-secondary" onClick={undoClear}>
