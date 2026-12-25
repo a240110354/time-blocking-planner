@@ -1,24 +1,25 @@
 {
-  "title": "Cookie Policy – Time Blocking Planner",
-  "description": "The only cookies this site sets are the essential ones for a signed-in session. No advertising or tracking cookies.",
+  "title": "Cookie Policy — Time Blocking Planner",
+  "description": "Cookie Policy for Time Blocking Planner: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "This site sets no advertising or tracking cookies. One essential cookie keeps you signed in if you have a Pro account.",
+  "heroText": "This page states the cookie policy for Time Blocking Planner. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "essential-cookies",
-      "title": "Essential cookies only",
-      "body": "When you sign in, the site sets a session cookie so your account stays recognised between page loads. Without it, a paid plan could not stay active as you move around the site. You can decline or delete it in your browser; the planner keeps working, but a signed-in session will not persist."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "no-consent-banner",
-      "title": "Why there is no consent banner",
-      "body": "Consent banners exist to ask permission for advertising and tracking cookies. This site sets none of those, so there is nothing to consent to — the [privacy policy](/privacy/) describes everything the site stores, including what stays in your own browser."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookie Policy"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-25"
   }
 }

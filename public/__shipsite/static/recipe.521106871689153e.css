@@ -1,0 +1,29 @@
+:root{
+  --background:#f6f4ee;
+  --surface:#ffffff;
+  --text:#23262b;
+  --accent:#993056;
+  --on-accent:#ffffff;
+  --secondary:#2e5f52;
+  --line:#d9d4c8;
+  --surface-alt:#fbfaf6;
+  --radius:10px;
+  --radius-inner:7px;
+}
+body{background:var(--background);color:var(--text);font-family:'Albert Sans',system-ui,sans-serif;line-height:1.6;}
+h1,h2,h3{font-family:'Bitter',Georgia,serif;font-weight:600;color:var(--text);letter-spacing:-0.01em;}
+a{color:var(--secondary);}
+.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-inner);}
+.ss-primary:hover{background:#7d2545;}
+.ss-primary[aria-disabled='true']{background:#e5c3d0;color:#8c5a6c;cursor:not-allowed;}
+.ss-secondary{text-decoration:underline;color:var(--secondary);}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+ 
+.block-berry{background:#993056;color:#fff;}
+.block-pine{background:#2e5f52;color:#fff;}
+.block-slate{background:#3f4f61;color:#fff;}
+.block-ochre{background:#8a5d1d;color:#fff;}
+ 
+.week-grid{background:var(--surface);}
+.week-grid .hour-row{border-top:1px solid #e8e4da;}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
