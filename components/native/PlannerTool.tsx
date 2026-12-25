@@ -267,7 +267,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
       data-state={state}
       data-error={errorCode}
     >
-      <div className="ss-tool-body" data-tool-output>
+      <div className="ss-tool-body">
         {/* ---- Form part ---- */}
         <div className="ss-tool-part">
           <div className="ss-field">
@@ -333,21 +333,18 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
                   <span className="task-name">
                     <span className="task-title">{t.name}</span> · {formatDur(t.dur)}
                   </span>
-                  <button type="button" className="task-remove" aria-label={`${strings.removeTaskLabel}: ${t.name}`} onClick={() => removeTask(t.id)}>
-                    ×
-                  </button>
+
                 </li>
               ))}
             </ul>
           )}
 
-          <button type="button" className="link-example" onClick={loadExample}>
-            {strings.exampleWeek}
-          </button>
-
           {/* ---- More options: everything the plan needs beyond the core loop ---- */}
           <details className="ss-tool-more">
             <summary>{strings.moreOptions}</summary>
+            <button type="button" className="link-example" onClick={loadExample}>
+              {strings.exampleWeek}
+            </button>
             <label className="fold-check">
               <input type="checkbox" checked={clock24} onChange={toggleClock} />
               <span>{strings.clock24}</span>
@@ -397,8 +394,8 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
           </details>
         </div>
 
-        {/* ---- Grid part ---- */}
-        <div className="ss-tool-part">
+        {/* ---- Grid part: the result ---- */}
+        <div className="ss-tool-part" data-tool-output>
           {sample && (
             <div className="sample-note" data-shipsite-sample>
               <span className="sample-badge">{strings.sampleBadge}</span>

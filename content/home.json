@@ -5,7 +5,7 @@
   "heroText": "Plan your week with time blocking: add your tasks, drag them onto a weekly schedule grid, and print the result or export it as a PDF or image. Free, no sign-up, no watermark — the planner runs in your browser and nothing you enter is uploaded.",
   "ctas": [
     {
-      "label": "Build my weekly schedule",
+      "label": "Add a task to your week",
       "href": "/",
       "primary": true
     },

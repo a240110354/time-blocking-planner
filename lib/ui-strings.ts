@@ -39,7 +39,7 @@ export const primary = {
   gridDayLabel: "Day grid, hour rows from 8 am to 6 pm",
   sampleBadge: "Sample week",
   sampleNote:
-    "This example week teaches every move: drag a block, tap one to select it, switch views. Clear schedule to start yours.",
+    "A ready-made week to practise on — clear it to start yours.",
   selectHint: "Tap a block to select it, then tap a spot on the grid to move it.",
   chipSmaller: "−15 min",
   chipLonger: "+15 min",

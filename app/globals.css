@@ -442,6 +442,11 @@ a:hover { color: var(--accent); }
 
 /* Closing band + prose */
 .prose { margin: 0 0 12px; max-width: 62ch; overflow-wrap: break-word; }
+/* Pricing doc: the plan cards sit two up so the prose in each card keeps a
+   readable measure (45–75ch); the h1 takes the kit's display step (--step-4,
+   the value behind text-display). */
+.ss-pricing .ss-doc-head h1 { font-size: var(--step-4); }
+.ss-pricing .ss-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ss-lede { font-size: 17px; line-height: 1.55; color: var(--text-muted); margin-top: 10px; }
 .closing-ctas { margin-top: 6px; }
 
