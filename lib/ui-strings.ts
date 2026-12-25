@@ -81,6 +81,7 @@ export const primary = {
   pricingCtaYearly: "Get Pro yearly, $59/year",
   pricingCtaPack: "Get the Template Pack, $9",
   pricingCtaFree: "Use the planner, free",
+  pricingComingSoon: "Coming soon",
 
   // Contact form
   contactFormTitle: "Write to us",

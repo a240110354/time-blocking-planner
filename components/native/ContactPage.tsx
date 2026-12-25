@@ -52,7 +52,7 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
   return (
     <>
       <SkipLink href="#main" />
-      <SiteHeader config={config} current={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="ss-doc ss-contact">
         <header className="ss-doc-head">
           <h1>{content.h1}</h1>

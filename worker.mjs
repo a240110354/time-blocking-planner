@@ -225,7 +225,10 @@ export default {
       const api = await apiDispatch(request, env, ctx);
       if (api) return api;
     }
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    // An environment without the asset binding (a bare smoke env) still owes
+    // visitors an honest 404, never an unhandled TypeError.
+    const assets = env.ASSETS ?? { fetch: () => new Response("Not found", { status: 404 }) };
+    const response = await retainedStyle(request, await assets.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

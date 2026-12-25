@@ -12,34 +12,10 @@ type TableSpec = {
   lastCheckedAt?: string;
 };
 
-/** The checkout call to action per plan card, keyed by the card's title. */
-function planAction(
-  title: string,
-  strings: ReturnType<typeof uiStringsFor>,
-): { href: string; label: string; product?: string; primary?: boolean } {
-  if (title.startsWith("Pro, billed yearly")) {
-    return {
-      href: "/api/pay/checkout?plan=pro_annual",
-      label: strings.pricingCtaYearly,
-      product: "pro_annual",
-    };
-  }
-  if (title.startsWith("Template Pack")) {
-    return {
-      href: "/api/pay/checkout?plan=template_pack",
-      label: strings.pricingCtaPack,
-      product: "template_pack",
-    };
-  }
-  if (title.startsWith("Pro")) {
-    return {
-      href: "/api/pay/checkout?plan=pro_monthly",
-      label: strings.pricingCtaMonthly,
-      product: "pro_monthly",
-      primary: true,
-    };
-  }
-  return { href: "/#tool", label: strings.pricingCtaFree };
+/** Paid cards by their title. The site launches free first: paid plans stay on
+    the card as "Coming soon" with nothing to buy today — no checkout, no sign-in. */
+function isPaid(title: string): boolean {
+  return title.startsWith("Pro") || title.startsWith("Template Pack");
 }
 
 export function PricingPage({ route, content, config }: NativeRouteProps) {
@@ -50,7 +26,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
   return (
     <>
       <SkipLink href="#main" />
-      <SiteHeader config={config} current={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="ss-doc ss-pricing">
         <header className="ss-doc-head">
           <h1>{content.h1}</h1>
@@ -62,29 +38,18 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
           <div className="ss-plans">
             {plans.map((plan) => {
               const title = plan.title ?? "";
-              const action = planAction(title, strings);
+              const paid = isPaid(title);
               return (
-                <article
-                  key={title}
-                  className={action.primary ? "ss-plan ss-plan-featured" : "ss-plan"}
-                >
+                <article key={title} className={paid ? "ss-plan" : "ss-plan ss-plan-featured"}>
                   <h2>{title}</h2>
                   <Prose text={plan.body ?? ""} />
-                  {action.product ? (
-                    <a
-                      className="ss-primary ss-plan-cta"
-                      href={action.href}
-                      data-shipsite-checkout=""
-                      data-product={action.product}
-                      data-shipsite-cta=""
-                      data-shipsite-moment="page"
-                      data-shipsite-offer={action.product}
-                    >
-                      {action.label}
-                    </a>
+                  {paid ? (
+                    <p className="ss-plan-cta ss-plan-soon" aria-disabled="true">
+                      {strings.pricingComingSoon}
+                    </p>
                   ) : (
-                    <a className="ss-secondary ss-plan-cta" href={action.href}>
-                      {action.label}
+                    <a className="ss-secondary ss-plan-cta" href="/#tool">
+                      {strings.pricingCtaFree}
                     </a>
                   )}
                 </article>

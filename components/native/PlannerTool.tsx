@@ -254,7 +254,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
     else if (e.key === "Escape") { setSelected(null); }
   };
 
-  const state = formError || exportError ? "error" : touched && tasks.length > 0 ? "success" : undefined;
+  const state = formError || exportError ? "error" : touched && tasks.length > 0 ? "success" : "idle";
   const errorCode = formError ? "name_or_slot" : exportError ? "export_failed" : undefined;
 
   return (
@@ -277,6 +277,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
             <input
               id="task-name"
               name="task-name"
+              data-tool-input="task-name"
               type="text"
               ref={nameRef}
               value={name}
@@ -293,7 +294,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
               <label className="ss-field-label" htmlFor="tbp-dur">
                 {strings.duration}
               </label>
-              <select id="tbp-dur" name="tbp-dur" value={String(dur)} onChange={(e) => setDur(Number(e.target.value))}>
+              <select id="tbp-dur" name="tbp-dur" data-tool-input="tbp-dur" value={String(dur)} onChange={(e) => setDur(Number(e.target.value))}>
                 {DURATIONS.map((d) => (
                   <option key={d} value={String(d)}>
                     {formatDur(d)}
@@ -305,7 +306,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
               <label className="ss-field-label" htmlFor="block-color">
                 {strings.colour}
               </label>
-              <select id="block-color" name="block-color" value={colour} onChange={(e) => setColour(e.target.value as Colour)}>
+              <select id="block-color" name="block-color" data-tool-input="block-color" value={colour} onChange={(e) => setColour(e.target.value as Colour)}>
                 {COLOURS.map((c) => (
                   <option key={c} value={c}>
                     {strings[c]}
@@ -314,7 +315,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
               </select>
             </div>
           </div>
-          <button type="button" className="ss-primary ss-tool-action" onClick={addTask}>
+          <button type="button" className="ss-primary ss-tool-action" data-tool-action="primary" data-jtbd-action="add-task" onClick={addTask}>
             {strings.addTask}
           </button>
           {formError && (

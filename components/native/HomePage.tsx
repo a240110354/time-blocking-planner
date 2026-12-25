@@ -18,7 +18,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
   return (
     <>
       <SkipLink href="#main" />
-      <SiteHeader config={config} current={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <PlannerTool strings={strings} />

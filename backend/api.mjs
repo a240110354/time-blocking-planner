@@ -529,5 +529,48 @@ export async function handleApi(request, env, _ctx) {
     return json({ error: "method_not_allowed" }, 405);
   }
   if (path === "/api/_site/contact" && method === "POST") return handleContact(request, env);
+  if (path === "/api/_site/events" && method === "POST") return handleEvents(request, env);
   return null;
+}
+
+/**
+ * The kit's single {name, path, props, sid} event. Aggregate events (empty
+ * sid) are stored with no identifiers at all; a consented session's sid is
+ * kept so its funnel can be read back. Best-effort: analytics never breaks
+ * the page, so a missing table or database still answers success.
+ */
+async function handleEvents(request, env) {
+  let payload;
+  try {
+    payload = await request.json();
+  } catch {
+    return json({ error: "bad_json" }, 400);
+  }
+  const name = typeof payload?.name === "string" && payload.name.trim() ? payload.name.trim().slice(0, 80) : "";
+  if (!name) return json({ error: "missing_name" }, 400);
+  const path = typeof payload?.path === "string" && payload.path ? payload.path.slice(0, 300) : "/";
+  const sid = typeof payload?.sid === "string" && payload.sid ? payload.sid.slice(0, 64) : null;
+  const props = {};
+  if (payload?.props && typeof payload.props === "object") {
+    for (const [key, value] of Object.entries(payload.props)) {
+      const kind = typeof value;
+      if (kind === "string" || kind === "number" || kind === "boolean") props[String(key).slice(0, 80)] = value;
+    }
+  }
+  if (!sid) {
+    delete props.sid;
+    delete props.attempt_id;
+    delete props.checkout_id;
+    delete props.order_id;
+  }
+  if (env.DB) {
+    try {
+      await env.DB.prepare("INSERT INTO shipsite_events (name, path, props, sid, created_at) VALUES (?, ?, ?, ?, ?)")
+        .bind(name, path, JSON.stringify(props).slice(0, 2000), sid, Date.now())
+        .run();
+    } catch {
+      // Analytics is best-effort; the page must never learn of a store hiccup.
+    }
+  }
+  return new Response(null, { status: 204, headers: { "cache-control": "no-store" } });
 }
