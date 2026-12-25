@@ -2,7 +2,7 @@
   "title": "Time Blocking Planner – Free Online Weekly Planner, No Sign-Up",
   "description": "A free online time blocking planner: add tasks, drag blocks onto a weekly schedule grid, then print or export as PDF or image. No sign-up, no watermark.",
   "h1": "Time Blocking Planner",
-  "heroText": "Plan your week with time blocking: add your tasks, drag them onto a weekly schedule grid, and print the result or export it as a PDF or image. Free, no sign-up, no watermark — the planner runs in your browser and nothing you enter is uploaded.",
+  "heroText": "The planner below opens with a real, editable example week — drag any block to make it yours.",
   "ctas": [
     {
       "label": "Add a task to your week",
@@ -17,21 +17,45 @@
   ],
   "sections": [
     {
-      "id": "how-it-works",
-      "title": "How the planner works",
-      "body": "Every step happens on the grid at the top of this page, the same grid your plan prints from.",
+      "id": "template-example",
+      "title": "This week's template example: a real, editable example week",
+      "body": "This is a time blocking planner template, not a screenshot: it is the exact week the planner opens with — ten blocks placed where a working week actually needs them, including a deliberate Wednesday overlap you can watch sit side by side in one day column. Scroll up to [the planner](#tool), drag any block, and the template becomes your week to edit."
+    },
+    {
+      "id": "three-steps",
+      "title": "Three steps to use the template",
+      "body": "Why blocks, gaps and a weekly review matter is the [step-by-step guide](/time-blocking-guide/)'s job — it walks the whole method. Here, the template takes three moves:",
       "steps": [
         {
-          "title": "List the week's tasks",
-          "body": "Type a task name, pick its length — 15, 30, 45, 60, 90, 120 or 180 minutes — and one of four block colours, then press Add. The planner places it in the first free slot so nothing starts mid-hour, and you drag it where it belongs. A 90-minute report draft and a 30-minute inbox sweep each get the time they actually take."
+          "title": "Open the template",
+          "body": "The planner at the top of the page already holds the example week — nothing to set up or import."
         },
         {
-          "title": "Drag blocks onto the grid",
-          "body": "Drag a block to another day or hour; drops snap to 15 minutes. Select a block and the chips under the grid make it 15 minutes shorter or longer, or move it a day earlier or later — the arrow keys do the same from the keyboard. Overlapping blocks sit side by side in the same day column, so a clash is visible the moment you make it: fix it on the grid instead of discovering it on Tuesday. Week view lays out all seven days; day view gives one day the full width."
+          "title": "Make it yours",
+          "body": "Drag blocks to another day or hour (drops snap to 15 minutes), rename tasks, and change a block's length with the chips or the arrow keys."
         },
         {
-          "title": "Print it or take it with you",
-          "body": "Export the finished week as a PNG image or a PDF, or print it straight onto paper — day view prints just that one day. The grid opens with a sample week demonstrating every move: drag one of its blocks and it becomes yours to edit, Clear schedule empties the grid and Undo brings it straight back."
+          "title": "Keep it or start over",
+          "body": "Save the week as a named plan in this browser (up to 3), or Clear schedule and rebuild from an empty grid — Undo brings the template straight back."
+        }
+      ]
+    },
+    {
+      "id": "print-export",
+      "title": "Print and export your week plan",
+      "body": "A time blocking planner only earns its keep once the plan leaves the screen — on paper, in a PDF, or as an image. When the week looks right:",
+      "steps": [
+        {
+          "title": "Print the week",
+          "body": "Print straight onto paper from the browser; day view prints just that one day."
+        },
+        {
+          "title": "Export as PDF",
+          "body": "One file with the whole week, ready to share or file."
+        },
+        {
+          "title": "Export as PNG",
+          "body": "An image of the grid for chats, docs or your notes app."
         }
       ]
     },
@@ -47,8 +71,8 @@
     },
     {
       "id": "start",
-      "title": "Plan this week now",
-      "body": "The grid at the top of the page is the planner: drag your first block into place, then print the week."
+      "title": "Back to the planner and start this week",
+      "body": "The template week is still sitting on the grid at the top of the page. Open the time blocking planner, drag your first block into place, then print the week."
     }
   ],
   "faq": [

@@ -183,6 +183,13 @@ a:hover { color: var(--accent); }
    result, its adjusting controls and the export row — stays inside one screen.
    A part taller than the frame scrolls inside itself instead of pushing the
    export row below the fold; auto margins centre the parts when there is room. */
+/* Page h1 takes the kit's display step (--step-4, the value behind
+   text-display): a page title sits one step above its 18px lead copy on
+   the hero pages and the doc pages alike, not at the kit's smaller
+   default steps. */
+.ss-hero h1,
+.ss-doc-head h1 { font-size: var(--step-4); }
+
 @media (min-width: 46rem) {
   .ss-hero-tool .ss-tool { max-block-size: calc(100svh - var(--ss-first-screen-top, 11rem)); }
   .ss-hero-tool .ss-tool > .ss-tool-body { min-block-size: 0; }
