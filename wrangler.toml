@@ -21,6 +21,7 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-1b23bf10-ed7-time-blocking-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+WAFFO_STORE_ID = "STO_1Vm2btZr1kNB6t5oOERCpJ"
 
 [env.preview]
 name = "time-blocking-planner-preview"
@@ -48,6 +49,7 @@ migrations_dir = "migrations"
 NEXT_PUBLIC_SITE_URL = "https://prj-1b23bf10-ed7-time-blocking-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 SHIPSITE_PROJECT_ID = "prj_1b23bf10-ed7"
+WAFFO_STORE_ID = "STO_1Vm2btZr1kNB6t5oOERCpJ"
 
 [env.production]
 name = "time-blocking-planner"
@@ -75,3 +77,4 @@ migrations_dir = "migrations"
 NEXT_PUBLIC_SITE_URL = "https://prj-1b23bf10-ed7-time-blocking-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
 SHIPSITE_PROJECT_ID = "prj_1b23bf10-ed7"
+WAFFO_STORE_ID = "STO_1Vm2btZr1kNB6t5oOERCpJ"

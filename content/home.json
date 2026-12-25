@@ -19,26 +19,26 @@
     {
       "id": "how-it-works",
       "title": "How the planner works",
-      "body": "Three steps, all on this page. Nothing to install and nothing to learn beyond the grid itself.",
+      "body": "Every step happens on the grid at the top of this page, the same grid your plan prints from.",
       "steps": [
         {
           "title": "List the week's tasks",
-          "body": "Type each task with the time it needs and a colour. A 90-minute report draft, a 30-minute inbox sweep, a two-hour study session — every block gets the duration it deserves instead of a vague checkbox."
+          "body": "Type a task name, pick its length — 15, 30, 45, 60, 90, 120 or 180 minutes — and one of four block colours, then press Add. The planner places it in the first free slot so nothing starts mid-hour, and you drag it where it belongs. A 90-minute report draft and a 30-minute inbox sweep each get the time they actually take."
         },
         {
           "title": "Drag blocks onto the grid",
-          "body": "Drop each block onto the hour by hour schedule of a single day, or onto the weekly schedule grid when you are planning all seven days at once. Overlaps are visible immediately, so you fix the clash on the grid instead of discovering it on Tuesday."
+          "body": "Drag a block to another day or hour; drops snap to 15 minutes. Select a block and the chips under the grid make it 15 minutes shorter or longer, or move it a day earlier or later — the arrow keys do the same from the keyboard. Overlapping blocks sit side by side in the same day column, so a clash is visible the moment you make it: fix it on the grid instead of discovering it on Tuesday. Week view lays out all seven days; day view gives one day the full width."
         },
         {
           "title": "Print it or take it with you",
-          "body": "Export the finished plan as a PDF or an image, or print it straight away. For daily time blocking, switch the same tasks onto the day view and print one day at a time."
+          "body": "Export the finished week as a PNG image or a PDF, or print it straight onto paper — day view prints just that one day. The grid opens with a sample week demonstrating every move: drag one of its blocks and it becomes yours to edit, Clear schedule empties the grid and Undo brings it straight back."
         }
       ]
     },
     {
       "id": "limits",
       "title": "What is free — and what Pro adds",
-      "body": "The whole job above is free: no account, no watermark, no export limits. What the free tier keeps on your device is bounded: up to 3 saved plans and 3 starter templates. [Pro](/pricing/) adds cloud sync across devices, 100 saved plans and the full template library of 40+ printable time-block templates."
+      "body": "The whole job above is free: no account, no watermark, no export limits, and nothing you enter leaves your browser. What the free tier keeps is bounded: up to 3 saved plans (named snapshots of a week, stored in this browser) and the 3 starter templates — Weekly reset, Deep-work day and Admin day. [Pro](/pricing/) is for plans that follow you: cloud sync across devices, up to 100 saved plans and the full library of 40+ printable time-block templates."
     },
     {
       "id": "faq",
@@ -48,7 +48,7 @@
     {
       "id": "start",
       "title": "Plan this week now",
-      "body": "The grid above is the planner — your first block is a drag away."
+      "body": "The grid at the top of the page is the planner: drag your first block into place, then print the week."
     }
   ],
   "faq": [
@@ -62,15 +62,15 @@
     },
     {
       "question": "Do I need an account to use the planner?",
-      "answer": "No. The planner works the moment the page loads, and no sign-up is asked for at any step. Plans you save stay in this browser on your device, up to 3 of them. If you want your plans to follow you to other devices, that is what the Pro plan adds — see [what the plans include](/pricing/). Details on what the site stores are in the [privacy policy](/privacy/)."
+      "answer": "No. The planner works the moment the page loads, and no sign-up is asked for at any step. Plans you save stay in this browser on your device, up to 3 of them; they are not uploaded, and another browser or device cannot see them. If your plans should follow you, that is what the Pro plan adds — see [what the plans include](/pricing/). Details on what the site stores are in the [privacy policy](/privacy/)."
     },
     {
       "question": "How is this different from paid planning apps?",
-      "answer": "The big paid planners sell AI scheduling, calendar integrations and team features, and they charge monthly subscriptions, most around $17–34 per seat ([Sunsama's pricing page](https://www.sunsama.com/pricing), read December 2025). This site does one job: it helps you lay out a week or a day and hand you a printable plan. If that is the job you came for, the free tier already finishes it; [the pricing page](/pricing/) shows what a paid plan would add."
+      "answer": "The big paid planners sell AI scheduling, calendar integrations and team features, and they charge monthly subscriptions, most around $17–34 per seat ([Sunsama's pricing page](https://www.sunsama.com/pricing), read December 2025). This site does one job: it helps you lay out a week or a day and hands you a printable plan. If that is the job you came for, the free tier already finishes it; [the pricing page](/pricing/) shows what a paid plan would add."
     },
     {
       "question": "Something in the planner looks wrong — what do I do?",
-      "answer": "Write to us through the [contact form](/contact/) and include what you did, what you expected and what you got — for example the block duration you set and where it landed on the grid. Small tools improve fastest from exact reports like that, and every message is read."
+      "answer": "Write to us through the [contact form](/contact/) and include what you did, what you expected and what you got — for example the block duration you set and where the block landed on the grid. Small tools improve fastest from exact reports like that, and every message is read."
     }
   ],
   "schema": {
