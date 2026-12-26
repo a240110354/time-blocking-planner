@@ -65,6 +65,16 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
             if (table) {
               const columns = table.columns ?? [];
               const rows = table.rows ?? [];
+              // Two table shapes: a comparison table's first column is the row
+              // label itself (its header stays visually hidden), while a table
+              // whose rows carry one cell per column labels that first column
+              // in thead like any other.
+              const labelledFirstColumn =
+                rows.length > 0 &&
+                rows.every((row) => (row.cells?.length ?? 0) === columns.length);
+              const dataCellCount = labelledFirstColumn
+                ? columns.length - 1
+                : columns.length;
               return (
                 <Section key={section.id} id={section.id} title={section.title}>
                   {section.body && <Prose text={section.body} />}
@@ -73,9 +83,11 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
                       {table.caption && <caption>{table.caption}</caption>}
                       <thead>
                         <tr>
-                          <th scope="col">
-                            <span className="ss-visually-hidden">Difference</span>
-                          </th>
+                          {!labelledFirstColumn && (
+                            <th scope="col">
+                              <span className="ss-visually-hidden">Difference</span>
+                            </th>
+                          )}
                           {columns.map((col) => (
                             <th scope="col" key={col}>
                               {col}
@@ -87,7 +99,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
                         {rows.map((row, i) => (
                           <tr key={i}>
                             <th scope="row">{row.cells?.[0]}</th>
-                            {columns.map((_, c) => (
+                            {Array.from({ length: dataCellCount }, (_, c) => (
                               <td key={c}>{row.cells?.[c + 1] ?? ""}</td>
                             ))}
                           </tr>

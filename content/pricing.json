@@ -29,6 +29,63 @@
       ]
     },
     {
+      "id": "pro-example",
+      "title": "Pro in practice: a sample you can verify",
+      "body": "No screenshots and no invented numbers: the sample below is rendered from the planner itself. It is the same editable example week the homepage planner opens with — under Pro it lives in your synced library, one of up to 100 saved plans, with the full library of 40+ printable templates. You can verify it right now: open the [free planner](/), press Load an example week, and you are looking at exactly what a Pro plan keeps in sync. Once your own plans are syncing and it holds up, tell us how it went through the [contact form](/contact/) — first-hand notes from real users are the only kind of review this site will ever publish.",
+      "table": {
+        "caption": "One of the 40+ Pro templates, rendered from the planner's own example week",
+        "columns": [
+          "Day",
+          "Time",
+          "Block",
+          "Length"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Monday",
+              "9:00 am – 10:30 am",
+              "Deep work on report",
+              "1.5 h"
+            ]
+          },
+          {
+            "cells": [
+              "Monday",
+              "11:00 am – 11:30 am",
+              "Team sync",
+              "30 min"
+            ]
+          },
+          {
+            "cells": [
+              "Wednesday",
+              "9:30 am – 11:00 am",
+              "1:1 design review",
+              "1.5 h"
+            ]
+          },
+          {
+            "cells": [
+              "Thursday",
+              "8:30 am – 10:30 am",
+              "Deep work on report",
+              "2 h"
+            ]
+          },
+          {
+            "cells": [
+              "Friday",
+              "9:00 am – 10:00 am",
+              "Planning next week",
+              "1 h"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-26"
+      }
+    },
+    {
       "id": "comparison",
       "title": "What separates the plans",
       "body": "One row per difference; everything else is the same across the plans.",
