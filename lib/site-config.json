@@ -1062,6 +1062,7 @@
   ],
   "footerNote": "Time Blocking Planner is an independent site, run by its owner, and is not affiliated with any of the planning apps it may mention by name. Plans you make without an account stay in your own browser.",
   "attribution": false,
+  "contactEmail": "hello@timeblockingplanner.xyz",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1072,7 +1073,8 @@
     "reviewPricing": true
   },
   "analyticsTags": {
-    "ga4": "G-Y0ZE9X29NF"
+    "ga4": "G-Y0ZE9X29NF",
+    "clarity": "zz26j7vmu5"
   },
   "googleSiteVerification": "bKw2Ud27GNDmFulYL_Kn6tNGjrazG3cKmzga8QgMfPY"
 }
