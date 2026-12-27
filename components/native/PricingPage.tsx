@@ -77,7 +77,12 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
                 : columns.length;
               return (
                 <Section key={section.id} id={section.id} title={section.title}>
-                  {section.body && <Prose text={section.body} />}
+                  {section.body?.split(/\s+(?=Open the free planner|Once your own plans)/).map((paragraph, index) => (
+                    <Prose key={index} text={paragraph} />
+                  ))}
+                  {section.id === "pro-example" && (
+                    <a className="ss-primary" href="/#tool">Open the free planner →</a>
+                  )}
                   <div className="ss-scroll">
                     <table className="ss-table">
                       {table.caption && <caption>{table.caption}</caption>}
@@ -98,7 +103,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
                       <tbody>
                         {rows.map((row, i) => (
                           <tr key={i}>
-                            <th scope="row">{row.cells?.[0]}</th>
+                            <th scope="row">{row.cells?.[0] === "Saved plans" ? <span style={{whiteSpace: "nowrap", fontSize: "0.875em"}}>Saved plans</span> : row.cells?.[0]}</th>
                             {Array.from({ length: dataCellCount }, (_, c) => (
                               <td key={c}>{row.cells?.[c + 1] ?? ""}</td>
                             ))}

@@ -205,6 +205,9 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
   };
 
   // ---- Grid geometry ----
+  const conflicts = tasks.filter(t => view === "week" && (laneInfo.get(t.id)?.lanes ?? 1) > 1)
+    .sort((a, b) => a.day - b.day || a.start - b.start);
+  const conflictNumbers = new Map(conflicts.map((t, i) => [t.id, i + 1]));
   const cols = view === "week" ? 7 : 1;
   const gridColumns = view === "week" ? `${GUTTER}px repeat(7, minmax(0, 1fr))` : `${GUTTER}px minmax(0, 1fr)`;
   const gridRows = `${HEAD}px repeat(${ROWS}, ${ROW_H}px)`;
@@ -422,6 +425,17 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
               ))}
             </div>
           )}
+          {conflicts.length > 0 && (
+            <div className="conflict-key">
+              <strong>Overlapping blocks</strong>
+              {conflicts.map(t => (
+                <div key={t.id} data-selected={selected === t.id || undefined}>
+                  <b>{conflictNumbers.get(t.id)}. {t.name}</b>{" "}
+                  <span>{DAY_NAMES[t.day]} {formatClock(t.start, clock24)}–{formatClock(t.start + t.dur, clock24)}</span>
+                </div>
+              ))}
+            </div>
+          )}
           <div className={view === "week" ? "grid-scroll" : "grid-scroll day-wrap"}>
             <div
               className="week-grid"
@@ -486,6 +500,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
                     onClick={() => setSelected((cur) => (cur === t.id ? null : t.id))}
                     onKeyDown={(e) => onBlockKeyDown(e, t)}
                   >
+                    {conflictNumbers.has(t.id) && <span className="conflict-number">{conflictNumbers.get(t.id)}</span>}
                     <span className="b-name">{t.name}</span>
                     <span className="b-time">
                       {formatClock(t.start, clock24)}–{formatClock(t.start + t.dur, clock24)}
