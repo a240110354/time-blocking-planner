@@ -463,11 +463,17 @@ async function handleContact(request, env) {
   if (!(await allowRequest(env, "contact:" + clientIp(request), 3, 3_600_000))) {
     return json({ error: "rate_limited" }, 429);
   }
-  await env.DB.prepare(
-    "INSERT INTO shipsite_contact_messages (id, name, email, message, ip, created_at) VALUES (?, ?, ?, ?, ?, ?)"
-  )
-    .bind(crypto.randomUUID(), name, email, message, clientIp(request), Date.now())
-    .run();
+  const id = "msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8)),
+    byte => byte.toString(16).padStart(2, "0")).join("");
+  const payload = JSON.stringify({ name, email, message });
+  try {
+    const result = await env.DB.prepare(
+      "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)"
+    ).bind(id, "/contact/", payload, new Date().toISOString()).run();
+    if (!result.success || result.meta?.changes !== 1) return json({ error: "not_stored" }, 503);
+  } catch {
+    return json({ error: "not_stored" }, 503);
+  }
   return json({ ok: true });
 }
 
