@@ -429,7 +429,7 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
             code (owner 2026-11-20); QA measures each outcome. */}
         {NativeInterior ? <NativeInterior route={route} content={content} config={pageConfig(renderConfig)} /> : null}
         {/* The owner's analytics tags, once, on the production build only. */}
-        <AnalyticsLoader tags={config.analyticsTags} />
+        <AnalyticsLoader />
       </body>
     </html>
   );
