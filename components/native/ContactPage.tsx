@@ -26,13 +26,14 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
+          name: String(data.get("name") ?? ""),
           email: String(data.get("email") ?? ""),
           message: String(data.get("message") ?? ""),
         }),
       });
       if (!response.ok) throw new Error(`status ${response.status}`);
       const body = (await response.json()) as { ok?: boolean };
-      if (!body.ok) throw new Error("not stored");
+      if (body.ok !== true) throw new Error("not stored");
       setState("stored");
       form.reset();
     } catch {
@@ -62,11 +63,16 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
         <Section id="write" title={strings.contactFormTitle}>
           <form data-shipsite-contact className="ss-contact-form" onSubmit={onSubmit}>
             <div className="ss-field">
+              <label htmlFor="contact-name">Name (optional)</label>
+              <input id="contact-name" name="name" autoComplete="name" maxLength={200} />
+            </div>
+            <div className="ss-field">
               <label htmlFor="contact-email">{strings.contactEmailLabel}</label>
               <input
                 id="contact-email"
                 name="email"
                 type="email"
+                maxLength={320}
                 required
                 autoComplete="email"
                 placeholder="you@example.com"
@@ -78,6 +84,7 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
                 id="contact-message"
                 name="message"
                 required
+                maxLength={5000}
                 rows={7}
                 placeholder={strings.contactMessagePlaceholder}
               />

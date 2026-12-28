@@ -1,3 +1,4 @@
+import {previewStore, productFor, begin, reconcile} from "./preview-payment.mjs";
 // backend/api.mjs — Time Blocking Planner's own API routes.
 // The planner itself never calls the server; these routes exist for the contact
 // form, Waffo checkout, cloud-synced plans (signed-in only) and the auth-bridge
@@ -315,10 +316,7 @@ async function handleWebhook(request, env) {
     if (ourOrderId && env.DB) {
       order = await env.DB.prepare("SELECT * FROM orders WHERE id=? LIMIT 1").bind(ourOrderId).first();
     }
-    if (!order && providerOrderId && env.DB) {
-      order = await env.DB.prepare("SELECT * FROM orders WHERE provider_ref=? LIMIT 1").bind(providerOrderId).first();
-    }
-    if (order) {
+    if (order && !await env.DB.prepare('SELECT reference FROM preview_checkouts WHERE reference=?').bind(order.id).first()) {
       if (/^order\.completed$|^subscription\.(activated|payment_succeeded)$/.test(type)) {
         await grantEntitlement(env, order.id, order.plan_id, order.user_id, email);
       } else if (/^refund\.succeeded$/.test(type)) {
@@ -465,11 +463,17 @@ async function handleContact(request, env) {
   if (!(await allowRequest(env, "contact:" + clientIp(request), 3, 3_600_000))) {
     return json({ error: "rate_limited" }, 429);
   }
-  await env.DB.prepare(
-    "INSERT INTO shipsite_contact_messages (id, name, email, message, ip, created_at) VALUES (?, ?, ?, ?, ?, ?)"
-  )
-    .bind(crypto.randomUUID(), name, email, message, clientIp(request), Date.now())
-    .run();
+  const id = "msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8)),
+    byte => byte.toString(16).padStart(2, "0")).join("");
+  const payload = JSON.stringify({ name, email, message });
+  try {
+    const result = await env.DB.prepare(
+      "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)"
+    ).bind(id, "/contact/", payload, new Date().toISOString()).run();
+    if (!result.success || result.meta?.changes !== 1) return json({ error: "not_stored" }, 503);
+  } catch {
+    return json({ error: "not_stored" }, 503);
+  }
   return json({ ok: true });
 }
 
@@ -515,8 +519,52 @@ export async function handleApi(request, env, _ctx) {
   if (path === "/api/auth/config" || path.startsWith("/api/auth/")) {
     return authFallbacks(request, env, url);
   }
+  if (path.startsWith('/api/pay/')) {
+    const store = previewStore(request,env);
+    if (store) {
+      try {
+        if (path === '/api/pay/webhook' && method === 'POST') {
+          let event;
+          try {
+            event = verifyWebhook(await request.text(),request.headers.get('x-waffo-signature'),{publicKey:store.publicKey});
+          } catch { return json({error:'bad_signature'},400); }
+          const d = event.data;
+          if (event.mode === 'test' && event.storeId === store.id && event.eventType === 'order.completed' && d?.orderMerchantExternalId) {
+            await reconcile(env.DB,store,store.testerId,d.orderMerchantExternalId,p =>
+              d.orderId === p.orderId && d.currency === p.currency && d.orderStatus === 'completed' &&
+              d.merchantProvidedBuyerIdentity === p.buyer && d.orderMetadata?.shipsite_project_id === p.project &&
+              d.orderMetadata?.shipsite_tier_id === p.tier && d.productMetadata?.shipsite_project_id === p.project &&
+              d.productMetadata?.shipsite_tier_id === p.tier && d.amount === (p.cents/100).toFixed(2) &&
+              d.chargedAmount === d.amount && d.refundedAmount === '0.00');
+          }
+          return json({ok:true});
+        }
+        const user = await currentUser(request,env);
+        if (user?.userId === store.testerId) {
+          const tier = url.searchParams.get('plan');
+          const product = productFor(store,tier);
+          if (path === '/api/pay/status' && isGet) return json({keysBound:true,ready:!!product,mode:'test',project:store.project,products:product?[product]:[]});
+          if (path === '/api/pay/checkout' && method === 'POST' && request.headers.get('origin') === store.verifiedOrigin) {
+            if (!product || url.searchParams.get('interval') !== product.interval) return json({error:'invalid_plan'},400);
+            return json({url:await begin(env.DB,store,user,product)});
+          }
+          if (method === 'GET' && (path === '/api/pay/return' || path === '/api/pay/plan')) {
+            const ref = url.searchParams.get('reference');
+            if (ref) await reconcile(env.DB,store,user.userId,ref);
+            else if (path === '/api/pay/plan') {
+              const {results} = await env.DB.prepare(`SELECT reference FROM preview_checkouts JOIN orders ON orders.id=reference
+                WHERE user_id=? AND status='pending' AND store=? AND project=? ORDER BY created_at DESC LIMIT 3`)
+                .bind(user.userId,store.id,store.project).all();
+              for (const row of results) await reconcile(env.DB,store,user.userId,row.reference);
+            }
+            if (path === '/api/pay/return') return Response.redirect(store.verifiedOrigin+'/',303);
+          }
+        }
+      } catch { return json({error:'verification_unavailable'},503); }
+    }
+    if (path === '/api/pay/checkout') return json({error:'sales_closed'},403);
+  }
   if (path === "/api/pay/plan" && isGet) return handlePlan(request, env);
-  if (path === "/api/pay/checkout" && isGet) return handleCheckout(request, env, url);
   if (path === "/api/pay/return" && isGet) return handleReturn(request, env, url);
   if (path === "/api/pay/webhook" && method === "POST") return handleWebhook(request, env);
   if (path === "/api/pay/portal" && isGet) return handlePortal(request, env, url);

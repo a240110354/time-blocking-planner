@@ -1074,7 +1074,11 @@
   },
   "analyticsTags": {
     "ga4": "G-Y0ZE9X29NF",
-    "clarity": "zz26j7vmu5"
+    "clarity": "zz26j7vmu5",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "timeblockingplanner.xyz"
+    }
   },
   "googleSiteVerification": "bKw2Ud27GNDmFulYL_Kn6tNGjrazG3cKmzga8QgMfPY"
 }
