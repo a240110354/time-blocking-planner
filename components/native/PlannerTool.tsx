@@ -120,7 +120,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
       return;
     }
     const task: Task = { id: `t-${Date.now().toString(36)}-${Math.floor(Math.random() * 1e6).toString(36)}`, name: trimmed, colour, day: slot.day, start: slot.start, dur };
-    commit([...tasks, task]);
+    commit([task, ...tasks]);
     retry.current = false;
     track("task_complete", job);
     if (view === "day") setDay(slot.day);

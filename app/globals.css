@@ -406,7 +406,9 @@ a:hover { color: var(--accent); }
 .block[data-selected="true"] { outline: 2px solid var(--text); outline-offset: 1px; }
 .block .b-name { display: block; overflow-wrap: anywhere; }
 .block .b-time { display: block; font-weight: 400; opacity: 0.85; font-size: 13px; white-space: nowrap; }
-.block-compact .b-time { display: none; }
+.grid-scroll:not(.day-wrap) .block-compact .b-time { display: none; }
+.day-wrap .block-compact { display: flex; align-items: center; gap: 8px; padding-block: 0; }
+.day-wrap .block-compact .b-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .block-berry { background: var(--block-berry); }
 .block-pine { background: var(--block-pine); }
 .block-slate { background: var(--block-slate); }

@@ -8,27 +8,6 @@
       "label": "Use the free planner",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "Choose monthly Pro",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro"
-    },
-    {
-      "label": "Choose yearly Pro",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-annual"
-    },
-    {
-      "label": "Buy the Template Pack",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "template-pack"
     }
   ],
   "sections": [
