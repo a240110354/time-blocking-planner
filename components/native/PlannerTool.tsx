@@ -26,6 +26,7 @@ import {
   bumpExports,
 } from "@/lib/planner";
 import { exportPng, exportPdf, printPlanner } from "@/lib/planner-export";
+import { track } from "@/lib/shipsite-events";
 import { fill, type UiStrings } from "@/lib/ui-strings";
 
 const GUTTER = 66; // time-label column, px
@@ -93,6 +94,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
     [clock24],
   );
 
+  const retry = useRef(false);
   const addTask = () => {
     const trimmed = name.trim();
     if (!trimmed) {
@@ -100,13 +102,19 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
       nameRef.current?.focus();
       return;
     }
+    const job = { capability: "weekly-time-block-planner", operation: "tool-spec", ...(retry.current ? { retry: true } : {}) };
+    track("task_start", job);
     const slot = findFreeSlot(tasks, dur);
     if (!slot) {
+      retry.current = true;
+      track("task_error", { ...job, reason: "no_slot" });
       setFormError(strings.noSlotError);
       return;
     }
     const task: Task = { id: `t-${Date.now().toString(36)}-${Math.floor(Math.random() * 1e6).toString(36)}`, name: trimmed, colour, day: slot.day, start: slot.start, dur };
     commit([...tasks, task]);
+    retry.current = false;
+    track("task_complete", job);
     if (view === "day") setDay(slot.day);
     setName("");
     nameRef.current?.focus();
@@ -196,7 +204,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
     try {
       if (kind === "png") await exportPng(tasks, clock24);
       else await exportPdf(tasks, clock24);
-      setExportsCount(bumpExports());
+      if (!sample) setExportsCount(bumpExports());
     } catch {
       setExportError(strings.exportFailed);
     } finally {
@@ -265,6 +273,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
       className="ss-tool"
       id="planner"
       aria-label={strings.toolLabel}
+      data-shipsite-manual-tasks="true"
       data-capability="weekly-time-block-planner"
       data-operation="tool-spec"
       data-state={state}

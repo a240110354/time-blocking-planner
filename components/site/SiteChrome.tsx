@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { AccountArea } from "@/components/AccountArea";
 import { usePathname } from "next/navigation";
 import { Brand, Header, Footer } from "@/components/Layout";
 import { resolveHref } from "@/lib/content";
@@ -40,11 +41,13 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           </a>
         );
       })}
-      actions={
+      actions={config.runtimeRequirements?.requiresAuth && !("freeFirstLaunch" in config && config.freeFirstLaunch) ? (
+        <AccountArea pricingHref={config.publicSalesAllowed ? "/pricing/" : ""} />
+      ) : current === "/" ? null : (
         <a className="ss-primary ss-header-cta" href="/#tool">
           {strings.usePlanner}
         </a>
-      }
+      )}
     />
   );
 }

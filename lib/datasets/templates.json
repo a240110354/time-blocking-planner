@@ -1,0 +1,119 @@
+{
+ "collection": "templates",
+ "observedAt": "2026-12-29T15:38:22.682Z",
+ "recordCount": 12,
+ "records": [
+  {
+   "name": "Example week",
+   "fields": {
+    "template-type": "Editable weekly time-blocking template",
+    "block-count": "10",
+    "monday-deep-work": "9:00 am–10:30 am: Deep work on report (1.5 h)",
+    "monday-team-sync": "11:00 am–11:30 am: Team sync (30 min)",
+    "tuesday-deep-work": "9:00 am–11:00 am: Deep work on report (2 h)",
+    "tuesday-gym": "12:00 pm–12:45 pm: Gym (45 min)",
+    "wednesday-design-review": "9:30 am–11:00 am: 1:1 design review (1.5 h)",
+    "wednesday-team-sync": "10:00 am–10:30 am: Team sync (30 min)",
+    "wednesday-overlap": "Design review and team sync intentionally overlap and appear side by side",
+    "thursday-deep-work": "8:30 am–10:30 am: Deep work on report (2 h)",
+    "thursday-admin": "4:00 pm–5:00 pm: Admin hour (1 h)",
+    "friday-planning": "9:00 am–10:00 am: Planning next week (1 h)",
+    "friday-gym": "5:00 pm–6:00 pm: Gym (1 h)"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/"
+  },
+  {
+   "name": "Monday",
+   "fields": {
+    "time": "9:00 am – 10:30 am",
+    "block": "Deep work on report",
+    "length": "1.5 h"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Wednesday",
+   "fields": {
+    "time": "9:30 am – 11:00 am",
+    "block": "1:1 design review",
+    "length": "1.5 h"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Thursday",
+   "fields": {
+    "time": "8:30 am – 10:30 am",
+    "block": "Deep work on report",
+    "length": "2 h"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Friday",
+   "fields": {
+    "time": "9:00 am – 10:00 am",
+    "block": "Planning next week",
+    "length": "1 h"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Price",
+   "fields": {
+    "pro": "$0",
+    "template-pack": "Monthly or yearly — see the plan cards above"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Saved plans",
+   "fields": {
+    "pro": "3 on this device",
+    "template-pack": "100, synced across devices"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Cloud sync across devices",
+   "fields": {
+    "pro": "No",
+    "template-pack": "Yes"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Templates",
+   "fields": {
+    "pro": "3 starter templates",
+    "template-pack": "Full library, 40+"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Account needed",
+   "fields": {
+    "pro": "No",
+    "template-pack": "Yes"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Support",
+   "fields": {
+    "pro": "Help pages",
+    "template-pack": "Priority email"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/pricing/"
+  },
+  {
+   "name": "Tuesday",
+   "fields": {
+    "time": "9:00 am – 11:00 am",
+    "block": "Deep work on report",
+    "length": "2 h"
+   },
+   "sourceUrl": "https://timeblockingplanner.xyz/"
+  }
+ ]
+}

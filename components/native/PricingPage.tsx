@@ -128,7 +128,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
           })}
 
         {(content.faq ?? []).length > 0 && (
-          <Section id="faq" title="Plan questions" band>
+          <Section id="answers" title="Plan questions" band>
             <Faq items={content.faq ?? []} />
           </Section>
         )}

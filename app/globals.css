@@ -505,3 +505,10 @@ a:hover { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Reading rhythm on the paper surface. */
+.ss-doc article p { max-inline-size: 80ch; }
+.ss-doc .ss-faq, .ss-doc details.ss-faq-item, .ss-pricing article.ss-plan { border: none; }
+.ss-doc details.ss-faq-item { padding-inline: 1.25rem; margin-block: .5rem; background: #fff; border-radius: 14px; }
+.ss-doc details.ss-faq-item[open] { background: #fbe0e8; }
+.ss-doc details.ss-faq-item summary:hover { color: #902047; }
