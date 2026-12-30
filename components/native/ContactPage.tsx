@@ -32,8 +32,8 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
         }),
       });
       if (!response.ok) throw new Error(`status ${response.status}`);
-      const body = (await response.json()) as { ok?: boolean };
-      if (body.ok !== true) throw new Error("not stored");
+      const body = (await response.json()) as { ok?: boolean; stored?: boolean };
+      if (body.ok !== true || body.stored !== true) throw new Error("not stored");
       setState("stored");
       form.reset();
     } catch {

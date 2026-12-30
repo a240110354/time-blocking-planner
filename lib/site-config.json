@@ -777,13 +777,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "accounts_missing",
-    "deferred": [
-      "google_sign_in"
-    ],
-    "reviewPricing": true
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -911,6 +904,13 @@
     }
   ],
   "footerNote": "Time Blocking Planner is independently run and is not affiliated with Google.",
+  "freeFirstLaunch": {
+    "reason": "accounts_missing",
+    "deferred": [
+      "google_sign_in"
+    ],
+    "reviewPricing": true
+  },
   "analyticsTags": {
     "ga4": "G-Y0ZE9X29NF",
     "clarity": "zz26j7vmu5",
@@ -918,5 +918,6 @@
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "timeblockingplanner.xyz"
     }
-  }
+  },
+  "googleSiteVerification": "bKw2Ud27GNDmFulYL_Kn6tNGjrazG3cKmzga8QgMfPY"
 }

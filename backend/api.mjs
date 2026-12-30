@@ -474,7 +474,7 @@ async function handleContact(request, env) {
   } catch {
     return json({ error: "not_stored" }, 503);
   }
-  return json({ ok: true });
+  return json({ ok: true, stored: true, id });
 }
 
 // --- Auth-bridge fallbacks: served only while lib/shipsite-auth.mjs returns null. ---
