@@ -25,6 +25,7 @@ export function GuidePage({ route, content, config }: NativeRouteProps) {
           <p><Inline text={content.heroText} /></p>
           <p>Here’s how to time block without connecting a calendar: open your work calendar beside the planner and compare them one day at a time. Use the calendar to answer “When have I promised to be somewhere?” and the planner to answer “What will I finish in the time that’s left?” If an invitation changes, update the busy time by hand. Moving a block here won’t notify anyone or change an invitation.</p>
           <p>Start with one outcome you can recognize at the end of the day. Instead of “report,” try “draft the three findings for Friday’s report.” Estimate how long the draft takes, including the few minutes you’ll need to find your notes. If it needs an uninterrupted hour, two half-hour openings won’t do the same job.</p>
+          <p><a href="/new-page/">Check four weeks of capacity with the monthly time blocking template</a></p>
         </Section>
         <Section id="busy-times" title="Copy only busy times and mark what cannot move">
           <p>Check that you’re looking at the same week in both places. Copy the day, start time and duration of each commitment. Leave out guest names, meeting links and confidential titles. For an appointment across town, count the journey there and back as busy time too.</p>

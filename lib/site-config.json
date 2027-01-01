@@ -102,6 +102,19 @@
       "lastModified": "2026-12-30"
     },
     {
+      "path": "/new-page/",
+      "contentKey": "new-page",
+      "title": "Monthly Time Blocking Template for a Four-Week Project",
+      "description": "Check four weeks of project hours against a delivery date, move work out of a short week and turn week one into a printable schedule.",
+      "index": true,
+      "canonical": "/new-page/",
+      "navLabel": "Monthly Time Blocking Template",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Time Blocking Planner Contact",
@@ -874,6 +887,10 @@
         {
           "label": "Time Blocking Guide",
           "href": "/time-blocking-guide/"
+        },
+        {
+          "label": "Monthly Time Blocking Template",
+          "href": "/new-page/"
         },
         {
           "label": "Contact",
