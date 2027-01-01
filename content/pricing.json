@@ -35,6 +35,19 @@
       ]
     },
     {
+      "id": "pro-example",
+      "title": "Pro in practice: a sample you can verify",
+      "body": "This example is free. On Wednesday, the entire 30-minute team sync overlaps the design review. Pro cross-device access is coming soon. For now, saved plans stay in this browser. Open the free planner and choose More options → Load an example week. Save your current plan first if you want to keep it.",
+      "table": {
+        "caption": "Wednesday in the example week",
+        "columns": ["Block", "Time"],
+        "rows": [
+          { "cells": ["1:1 design review", "9:30–11:00 am"] },
+          { "cells": ["Team sync", "10:00–10:30 am"] }
+        ]
+      }
+    },
+    {
       "id": "comparison",
       "title": "Compare plan features",
       "body": "Check what each plan keeps and what you can take with you.",

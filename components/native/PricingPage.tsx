@@ -9,7 +9,6 @@ type TableSpec = {
   caption?: string;
   columns?: string[];
   rows?: { cells?: string[] }[];
-  lastCheckedAt?: string;
 };
 
 /** Paid cards by their title. The site launches free first: paid plans stay on
@@ -95,7 +94,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
                           )}
                           {columns.map((col) => (
                             <th scope="col" key={col}>
-                              {col}
+                              {col.replace("Pro monthly or yearly", "Pro\u00a0monthly or\u00a0yearly")}
                             </th>
                           ))}
                         </tr>
@@ -112,11 +111,6 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
                       </tbody>
                     </table>
                   </div>
-                  {table.lastCheckedAt && (
-                    <p className="ss-table-note">
-                      Checked <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time>
-                    </p>
-                  )}
                 </Section>
               );
             }
