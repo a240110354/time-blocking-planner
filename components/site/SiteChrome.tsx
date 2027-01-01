@@ -40,11 +40,11 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           </a>
         );
       })}
-      actions={
+      actions={current === "/" ? null : (
         <a className="ss-primary ss-header-cta" href="/#tool">
           {strings.usePlanner}
         </a>
-      }
+      )}
     />
   );
 }

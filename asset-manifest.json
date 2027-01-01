@@ -1,11 +1,8 @@
 {
   "available": [
-    "/images/entities/price-row.svg",
-    "/images/entities/plans-row.svg",
-    "/images/entities/sync-row.svg",
-    "/images/entities/templates-row.svg",
-    "/images/entities/account-row.svg",
-    "/images/entities/support-row.svg"
+    "/images/entities/saved-plans.svg",
+    "/images/entities/printable-templates.svg",
+    "/images/entities/support.svg"
   ],
   "missing": []
 }

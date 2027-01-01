@@ -8,7 +8,7 @@ import { DAY_NAMES, DAY_START, DAY_END, formatClock, type Task } from "./planner
 const FILLS: Record<string, string> = {
   berry: "#993056",
   pine: "#2e5f52",
-  slate: "#52606d",
+  slate: "#315d96",
   ochre: "#9c6b1a",
 };
 

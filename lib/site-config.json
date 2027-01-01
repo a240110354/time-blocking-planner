@@ -1,16 +1,16 @@
 {
   "title": "Time Blocking Planner",
-  "description": "Plan your week with free time blocks in your browser: drag tasks onto a weekly grid, print it or export as PDF. No account, no watermark.",
+  "description": "Plan your week with time blocks in your browser. Drag tasks onto a schedule, then print or export it. No account or watermark.",
   "brandName": "Time Blocking Planner",
-  "domain": "time-blocking-planner.shipsite-preview.dev",
+  "domain": "timeblockingplanner.xyz",
   "language": "en",
   "locales": [],
   "routes": [
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Time Blocking Planner – Free Online Weekly Planner, No Sign-Up",
-      "description": "A free online time blocking planner: add tasks, drag blocks onto a weekly schedule grid, then print or export as PDF or image. No sign-up, no watermark.",
+      "title": "Time Blocking Planner – Free Weekly and Daily Schedule",
+      "description": "Use Time Blocking Planner to build a free weekly or daily schedule in your browser. Print or export it as a PDF or image, with no account or watermark.",
       "index": true,
       "canonical": "/",
       "navLabel": "Planner",
@@ -22,7 +22,7 @@
       "compositionIdOrTemplateFamily": "route:/",
       "coverageMode": "direct_screen",
       "representativeScreenId": null,
-      "designIrHash": "bbab9e476a91be8fa029a1224f4b5e7c00635d13b05521378186d5a6878aeb9f",
+      "designIrHash": "b304de42db8e24d5f491a6e384c34385fd8b7159b27d3fb283b2dde7ef06038e",
       "requiredStates": [
         "empty",
         "selected_or_uploaded",
@@ -40,15 +40,15 @@
         "download",
         "replace_or_reset"
       ],
-      "copyContractRef": "copy:bbfe2c37f2cef7ebef2a5ae7a9e8b5b4ed38ffb04c984b42793c7845e1b75006",
+      "copyContractRef": "copy:745a1e85b48741ba512465e84095156d6fd7071ace5e6fe4b72c16c08cb46d1f",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-25"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "Time Blocking Planner Pro – Plans & Pricing",
-      "description": "The planner is free. Pro adds cloud sync, 100 saved plans and the full template library; a one-time Template Pack buys 40+ printable templates forever.",
+      "title": "Time Blocking Planner Pricing",
+      "description": "Compare free planning, Pro subscriptions and the one-time Template Pack with Time Blocking Planner pricing.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -60,7 +60,7 @@
       "compositionIdOrTemplateFamily": "route:/pricing/",
       "coverageMode": "direct_screen",
       "representativeScreenId": null,
-      "designIrHash": "7c4a61d47207a7eaf05031a2135f3d4a0d345a757b9553c4bc8fc7499ecd955e",
+      "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
       "requiredStates": [
         "plans_ready",
         "checkout_unavailable_or_removed"
@@ -69,15 +69,43 @@
         "inspect_plan_limits",
         "select_plan_or_contact"
       ],
-      "copyContractRef": "copy:aa65d2effa055cebc971da5524547799f1777a7ea10aba4fc3e7e272687b5872",
+      "copyContractRef": "copy:9022f036bf15509ebc3242fff9e805980f6bd3943f8b68792bec75aba804c8da",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-25"
+      "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/time-blocking-guide/",
+      "contentKey": "time-blocking-guide",
+      "title": "How to Time Block: A Practical Guide | Time Blocking Planner",
+      "description": "Learn how to time block with a worked schedule, a method for handling interruptions, and practical fixes for plans that run over.",
+      "index": true,
+      "canonical": "/time-blocking-guide/",
+      "navLabel": "Time Blocking Guide",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/time-blocking-guide/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9f14076cf40ae400f646a963f3f8d50ebb1c1880b1afb97aa7671d2b753afb67",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:239bb529be15f4c859ba9e3abbed3649a8209577a81f43bee3f1f841be4f8cac",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "Contact Time Blocking Planner",
-      "description": "Write to Time Blocking Planner: report a wrong result, ask a billing question, or request deletion of your account data.",
+      "title": "Time Blocking Planner Contact",
+      "description": "Use the contact form for schedule, export, billing or privacy questions about Time Blocking Planner.",
       "index": false,
       "canonical": "/contact/",
       "navLabel": "Contact",
@@ -89,7 +117,7 @@
       "compositionIdOrTemplateFamily": "route:/contact/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "f659176a1eec8e38f94d0ef9bc980c0dd50f425d2ae4a86143d4d2b58756827f",
+      "designIrHash": "22d55de4153375762238ca1160d8ede01e6fbee3c3e45b338249326c94aa200a",
       "requiredStates": [
         "ready"
       ],
@@ -97,15 +125,15 @@
         "navigate_context",
         "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:6bc4c31ad41597df858174f4cdd38cc3a661ee6e301aa0b9f13e680a32f9ac74",
+      "copyContractRef": "copy:b2a2314e048b9354b7a1c124ff06fc2ff1ec2de7a20a894c85a551d67c6c5e2d",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-25"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "Privacy Policy – Time Blocking Planner",
-      "description": "What the Time Blocking Planner stores: your plan data stays in your browser unless you save it to an account, and the site runs no ad or tracking cookies.",
+      "title": "Time Blocking Planner Privacy Policy",
+      "description": "See where Time Blocking Planner processes schedules and how it uses account, contact and order information.",
       "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -117,7 +145,7 @@
       "compositionIdOrTemplateFamily": "route:/privacy/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "d7ba48e02d82a2d7391b70b47639d3899dff6507cbd128a691862fa01956591c",
+      "designIrHash": "c03bb8332be292559ae74fe70ea944be4038a4aabc09331e1b7a89cd887eb55a",
       "requiredStates": [
         "ready"
       ],
@@ -125,15 +153,15 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:d74672c8ff1d587f9839be7ce0eed5a3d7fc345463e1157d0469c16d597570df",
+      "copyContractRef": "copy:4cd4da8f95ee04fbc3dc26dd6a3c0738f0b414a403782b46dcd9b032842583cd",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-25"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "Terms of Service – Time Blocking Planner",
-      "description": "The terms for using the Time Blocking Planner: free use, Pro subscriptions, the one-time Template Pack, and acceptable use.",
+      "title": "Time Blocking Planner Terms",
+      "description": "Read the terms for using Time Blocking Planner, including responsibility for schedules and paid orders.",
       "index": false,
       "canonical": "/terms/",
       "navLabel": "Terms",
@@ -145,7 +173,7 @@
       "compositionIdOrTemplateFamily": "route:/terms/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "9e687dd305d049fc774a30ee47d6d5baec36f156e1282b8526e531704fe04bdb",
+      "designIrHash": "899529d93283d7fe09c68c252c3cb0b451669c869d85c1875a6aefccdf1ad2b5",
       "requiredStates": [
         "ready"
       ],
@@ -153,18 +181,19 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:119cf8cc768736fb3ff9b696742729fb1c3e06f0f15c93e242df1c14811dbbb3",
+      "copyContractRef": "copy:e19be1a64943c0251473e1a0b319a85d41a75192fb32c067f02843c5b0b6e9d4",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-25"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Cookie Policy – Time Blocking Planner",
-      "description": "The only cookies this site sets are the essential ones for a signed-in session. No advertising or tracking cookies.",
+      "title": "Time Blocking Planner Cookie Policy",
+      "description": "Read how Time Blocking Planner uses essential cookies and browser storage, and how to clear them.",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "Cookie Policy – Time Blocking Planner",
+      "navLabel": "Cookies",
+      "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -172,7 +201,7 @@
       "compositionIdOrTemplateFamily": "route:/cookies/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "0ae7b01864b2e4638245815c1f226330693ab3f71be8533d8e8a0071fb4ecfdd",
+      "designIrHash": "4cad5793a0ea607d3869b49e9b663557e410b097a2210392e6a9532c0976e5dd",
       "requiredStates": [
         "ready"
       ],
@@ -180,18 +209,19 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:0e2a40130da32397dc27be2f79130df28d85e9a4c4137c85d8bcb0416350ca31",
+      "copyContractRef": "copy:6b5b24bb262f376427cc6111e38043c6bb8b56ce25c5fdeebb88ec379dcd8da5",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-25"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "Refund Policy – Time Blocking Planner",
-      "description": "How refunds and cancellations work for Time Blocking Planner plans: cancel anytime, keep your files, and how to request a refund.",
+      "title": "Refund Policy | Time Blocking Planner",
+      "description": "Read the Time Blocking Planner refund policy for subscription renewals and Template Pack purchases, and find out how to request a refund.",
       "index": false,
       "canonical": "/refund/",
-      "navLabel": "Refund Policy – Time Blocking Planner",
+      "navLabel": "Refunds",
+      "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -199,7 +229,7 @@
       "compositionIdOrTemplateFamily": "route:/refund/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "26aa8721d6499e6375ae9072f5ca627aa64deec161156ba213ff186bcd617fcd",
+      "designIrHash": "16e8e54af9f8ac1507e99022b7a44fd93dd887f9099158811c126f8e2a5ca8da",
       "requiredStates": [
         "ready"
       ],
@@ -207,20 +237,9 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:fead138c2f40c8b9770ff6850c4d3694c3992a2794fe870faccb1e7c426293ec",
+      "copyContractRef": "copy:65b9dd097680c8e5b3b714e2bdaa8d3551b358a0c5c73131eeae646773cea8d2",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-25"
-    },
-    {
-      "path": "/time-blocking-guide/",
-      "contentKey": "time-blocking-guide",
-      "role": "guide",
-      "title": "How to Time Block: Step-by-Step Guide for Beginners",
-      "description": "Learn how to time block step by step: list tasks, estimate durations, build your time block schedule on a weekly grid, and print your first plan with the free planner.",
-      "index": true,
-      "navLabel": "Time Blocking Guide",
-      "lastModified": "2026-12-25",
-      "canonical": "/time-blocking-guide/"
+      "lastModified": "2026-12-30"
     }
   ],
   "nav": [
@@ -240,89 +259,68 @@
   "navGroups": [],
   "navMore": [],
   "design": {
-    "background": "#f6f4ee",
+    "background": "#f8eff2",
     "surface": "#ffffff",
     "text": "#23262b",
     "accent": "#993056",
     "font": "system-ui, sans-serif"
   },
   "visual": {
-    "layoutArchetype": "",
     "navigationModel": "",
-    "heroComposition": "",
     "radiusFamily": "",
     "buttonGeometry": "",
     "surfaceTreatment": "",
     "backgroundTexture": "",
-    "dataDisplay": "",
     "iconLanguage": "",
-    "sectionSequence": [
-      "planner-tool",
-      "what-is-free-limits",
-      "how-it-works-steps",
-      "faq",
-      "closing-action-back-to-the-tool"
-    ],
+    "sectionSequence": [],
     "density": "comfortable",
     "motion": "subtle",
     "motionMotifs": [
-      "",
-      "",
       ""
     ],
-    "typeScale": 1.4,
+    "typeScale": 1.32,
     "headingWeight": 600,
     "headingCase": "none",
     "contentMeasure": 80,
     "maxWidth": 1200,
     "colors": {
-      "background": "#f6f4ee",
+      "background": "#f8eff2",
       "surface": "#ffffff",
       "text": "#23262b",
       "accent": "#993056",
       "secondary": "#2e5f52",
       "gradient": {
         "angle": 180,
-        "from": "#ebdcdc",
-        "to": "#dab9c0"
+        "from": "#edd8df",
+        "to": "#dcb6c3"
       },
-      "font": "'Albert Sans',system-ui,-apple-system,'Segoe UI',sans-serif",
-      "headingFont": "'Bitter',Georgia,'Times New Roman',serif"
+      "font": "'Albert Sans', sans-serif",
+      "headingFont": "Bitter, Georgia, serif"
     },
     "variantDefaults": {
       "hero": "",
+      "faq": "",
       "primaryButton": "",
       "secondaryButton": "",
-      "select": "",
+      "notReadyPrimary": "",
       "textInput": "",
-      "emptyGrid": "",
-      "uploadArea": "",
+      "select": "",
       "slider": "",
-      "viewToggle": "",
-      "exportRow": "",
-      "errorState": "",
-      "mobileTool": ""
+      "uploadArea": ""
     },
-    "aestheticDirection": "marker on paper",
+    "aestheticDirection": "",
     "customDialect": {
       "space": {
-        "related": 1,
-        "group": 1.15,
-        "section": 1
+        "related": 0.9,
+        "group": 1,
+        "section": 1.1
       },
-      "headingTracking": "-0.01em",
-      "displayFloorBoost": 1,
-      "textureOpacity": 0,
-      "motion": {
-        "duration": 0.9,
-        "distance": 0.8,
-        "ease": "cubic-bezier(0.3,0,0.2,1)"
-      }
+      "textureOpacity": 0
     },
     "firstScreenBrief": "",
     "brandVoice": {
-      "headline": "Your week, on one sheet of paper.",
-      "lede": "Add your tasks, drag blocks onto a weekly grid, then print or export the plan — free, no sign-up, no watermark."
+      "headline": "Give your next task a place",
+      "lede": "Build a free weekly or daily schedule in your browser."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -335,52 +333,43 @@
           "type": "nav"
         },
         {
-          "type": "hero",
-          "variant": "一行紧凑标题，读作工具名，仅此一行",
-          "emphasis": "lead"
+          "type": "hero"
         },
         {
           "type": "tool",
-          "variant": "规划器甲板：左侧任务输入与已添加任务清单，右侧按小时分格的周网格（Day/Week 切换），底部一条导出/打印/清空行",
-          "capability": "weekly-time-block-planner",
-          "motion": "新块落格时有 200ms 的落下过渡，尊重 prefers-reduced-motion"
+          "variant": "选中日贯穿起止两端，任务之间按真实分钟留白",
+          "capability": "planner"
         },
         {
           "type": "row",
           "children": [
             {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "什么是免费、Pro 加什么，设为短清单，Pro 一句话带过",
-                  "source": "limits",
-                  "emphasis": "lead"
-                }
-              ]
+              "type": "steps",
+              "source": "how-it-works",
+              "span": 7
             },
             {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "三步纯数字走读，数字与正文同字号",
-                  "source": "how-it-works"
-                }
-              ]
+              "type": "media",
+              "source": "how-it-works",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "aside",
+          "children": [
+            {
+              "type": "prose",
+              "source": "limits"
             }
           ]
         },
         {
           "type": "faq",
-          "variant": "问题打开见答案，全站一种样式",
           "source": "faq"
         },
         {
           "type": "actions",
-          "variant": "一个收尾动作，用工具自己的动词，链接回本页规划器",
           "source": "start"
         },
         {
@@ -398,32 +387,59 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "variant": "一行标题加一句导语",
-            "emphasis": "lead"
+            "type": "hero"
           },
           {
             "type": "cards",
-            "variant": "三张套餐卡并排：Free、Pro（推荐，莓红描边）、Template Pack；年付经月/年切换显示",
-            "source": "plans",
-            "emphasis": "lead"
+            "source": "plans"
           },
           {
             "type": "table",
-            "variant": "分组行、推荐列着色",
             "source": "comparison",
             "mobilePresentation": "cards"
           },
           {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/time-blocking-guide/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
             "type": "prose",
-            "source": "trust",
-            "emphasis": "quiet"
+            "source": "what-is"
+          },
+          {
+            "type": "steps",
+            "source": "steps"
+          },
+          {
+            "type": "prose",
+            "source": "cal-newport-method"
+          },
+          {
+            "type": "prose",
+            "source": "mistakes"
           },
           {
             "type": "faq",
-            "variant": "折叠的问题，含取消与退款",
-            "source": "faq",
-            "collapse": "hide"
+            "source": "faq"
+          },
+          {
+            "type": "actions"
           },
           {
             "type": "footer"
@@ -439,63 +455,23 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "variant": "一行标题加一句说明",
-            "emphasis": "lead"
+            "type": "hero"
           },
           {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "form",
-                    "variant": "联系表单：姓名、邮箱、留言，状态行说明是否已发出",
-                    "capability": "contact-message",
-                    "children": [
-                      {
-                        "type": "input",
-                        "label": "Your name",
-                        "name": "name",
-                        "required": true,
-                        "inputType": "text"
-                      },
-                      {
-                        "type": "input",
-                        "label": "Your email",
-                        "name": "email",
-                        "required": true,
-                        "inputType": "email"
-                      },
-                      {
-                        "type": "textarea",
-                        "label": "Your message",
-                        "name": "message",
-                        "required": true
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "cards",
-                    "variant": "四类该写什么，卡片清单",
-                    "source": "what-to-write"
-                  },
-                  {
-                    "type": "prose",
-                    "source": "not-handled",
-                    "emphasis": "quiet"
-                  }
-                ]
-              }
-            ]
+            "type": "actions",
+            "variant": "现有联系表单及发送状态"
+          },
+          {
+            "type": "prose",
+            "source": "planner-help"
+          },
+          {
+            "type": "prose",
+            "source": "account-help"
+          },
+          {
+            "type": "prose",
+            "source": "other-services"
           },
           {
             "type": "footer"
@@ -511,20 +487,19 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "emphasis": "lead"
+            "type": "hero"
           },
           {
             "type": "prose",
-            "source": "tool-data"
+            "source": "schedules"
           },
           {
             "type": "prose",
-            "source": "account-data"
+            "source": "accounts"
           },
           {
             "type": "prose",
-            "source": "no-tracking"
+            "source": "requests"
           },
           {
             "type": "footer"
@@ -540,20 +515,15 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "emphasis": "lead"
+            "type": "hero"
           },
           {
             "type": "prose",
-            "source": "the-service"
+            "source": "use"
           },
           {
             "type": "prose",
-            "source": "paid-plans"
-          },
-          {
-            "type": "prose",
-            "source": "acceptable-use"
+            "source": "orders"
           },
           {
             "type": "footer"
@@ -569,16 +539,15 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "emphasis": "lead"
+            "type": "hero"
           },
           {
             "type": "prose",
-            "source": "essential-cookies"
+            "source": "essential"
           },
           {
             "type": "prose",
-            "source": "no-consent-banner"
+            "source": "clear"
           },
           {
             "type": "footer"
@@ -594,28 +563,19 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "emphasis": "lead"
+            "type": "hero"
           },
           {
             "type": "prose",
-            "source": "cancel-a-subscription"
+            "source": "cancel"
           },
           {
             "type": "prose",
-            "source": "when-refunds-are-possible"
+            "source": "eligibility"
           },
           {
             "type": "prose",
-            "source": "how-to-request-a-refund"
-          },
-          {
-            "type": "prose",
-            "source": "what-you-might-lose"
-          },
-          {
-            "type": "prose",
-            "source": "a-note-on-the-method"
+            "source": "request"
           },
           {
             "type": "footer"
@@ -631,52 +591,43 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "variant": "一行紧凑标题，读作工具名，仅此一行",
-            "emphasis": "lead"
+            "type": "hero"
           },
           {
             "type": "tool",
-            "variant": "规划器甲板：左侧任务输入与已添加任务清单，右侧按小时分格的周网格（Day/Week 切换），底部一条导出/打印/清空行",
-            "capability": "weekly-time-block-planner",
-            "motion": "新块落格时有 200ms 的落下过渡，尊重 prefers-reduced-motion"
+            "variant": "选中日贯穿起止两端，任务之间按真实分钟留白",
+            "capability": "planner"
           },
           {
             "type": "row",
             "children": [
               {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "prose",
-                    "variant": "什么是免费、Pro 加什么，设为短清单，Pro 一句话带过",
-                    "source": "limits",
-                    "emphasis": "lead"
-                  }
-                ]
+                "type": "steps",
+                "source": "how-it-works",
+                "span": 7
               },
               {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "steps",
-                    "variant": "三步纯数字走读，数字与正文同字号",
-                    "source": "how-it-works"
-                  }
-                ]
+                "type": "media",
+                "source": "how-it-works",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "aside",
+            "children": [
+              {
+                "type": "prose",
+                "source": "limits"
               }
             ]
           },
           {
             "type": "faq",
-            "variant": "问题打开见答案，全站一种样式",
             "source": "faq"
           },
           {
             "type": "actions",
-            "variant": "一个收尾动作，用工具自己的动词，链接回本页规划器",
             "source": "start"
           },
           {
@@ -686,196 +637,134 @@
       }
     }
   },
-  "capabilities": [
-    {
-      "id": "contact-message",
-      "title": "Send a message",
-      "summary": "联系表单通过站点的联系流程把留言发给站长；字段在浏览器端做基本校验。",
-      "operation": "text-transform",
-      "params": {
-        "pipeline": [
-          "trim",
-          "collapse-whitespace"
-        ],
-        "sourceInput": "message"
-      },
-      "execution": "client",
-      "privacy": "in-browser",
-      "privacyNote": "留言只用于回复，不留作他用",
-      "inputs": [
-        {
-          "id": "name",
-          "kind": "text",
-          "label": "Your name",
-          "required": true
-        },
-        {
-          "id": "email",
-          "kind": "text",
-          "label": "Your email",
-          "required": true
-        },
-        {
-          "id": "message",
-          "kind": "text",
-          "label": "Your message",
-          "required": true
-        }
-      ],
-      "outputs": [
-        {
-          "kind": "text",
-          "label": "Confirmation"
-        }
-      ],
-      "states": {
-        "idle": "表单为空，状态行安静",
-        "working": "按钮显示等待",
-        "success": "状态行确认已发送",
-        "error": "状态行说明哪里没填对",
-        "empty": "No result yet"
-      },
-      "validation": [
-        {
-          "id": "email-shape",
-          "rule": "email 含 @",
-          "message": "Enter a valid email address"
-        }
-      ],
-      "limits": {
-        "notes": "消息长度以平台联系流为准"
-      },
-      "telemetry": [
-        "contact-submit"
-      ]
-    }
-  ],
+  "capabilities": [],
   "toolSpecs": [
     {
-      "id": "weekly-time-block-planner",
-      "title": "Time Block Planner",
+      "id": "planner",
+      "title": "Time Blocking Planner",
       "jtbd": "Build a weekly or daily time-block schedule in the browser: the visitor adds tasks with name, duration and colour, drags them onto a week or day grid, and prints or exports the schedule as PDF or image — no account, no watermark.",
       "inputs": [
         {
-          "id": "task-name",
+          "id": "task",
           "kind": "text",
           "label": "Task name",
+          "placeholder": "e.g. Project work",
           "required": true
         },
         {
-          "id": "tbp-dur",
+          "id": "duration",
+          "kind": "number",
+          "label": "Minutes",
+          "required": true
+        },
+        {
+          "id": "colour",
           "kind": "select",
-          "label": "Duration",
-          "required": true,
+          "label": "Colour",
           "options": [
             {
-              "value": "15",
-              "label": "15 min"
+              "value": "blue",
+              "label": "Blue"
             },
             {
-              "value": "30",
-              "label": "30 min"
+              "value": "green",
+              "label": "Green"
             },
             {
-              "value": "45",
-              "label": "45 min"
-            },
-            {
-              "value": "60",
-              "label": "1 h"
-            },
-            {
-              "value": "90",
-              "label": "1.5 h"
-            },
-            {
-              "value": "120",
-              "label": "2 h"
-            },
-            {
-              "value": "180",
-              "label": "3 h"
+              "value": "berry",
+              "label": "Berry"
             }
           ]
         },
         {
-          "id": "block-color",
+          "id": "start",
+          "kind": "text",
+          "label": "Start time"
+        },
+        {
+          "id": "view",
           "kind": "select",
-          "label": "Colour",
-          "required": true,
+          "label": "View",
           "options": [
             {
-              "value": "berry",
-              "label": "Berry"
+              "value": "week",
+              "label": "Week"
             },
             {
-              "value": "pine",
-              "label": "Pine"
-            },
-            {
-              "value": "slate",
-              "label": "Slate"
-            },
-            {
-              "value": "ochre",
-              "label": "Ochre"
+              "value": "day",
+              "label": "Day"
             }
           ]
         }
       ],
       "output": {
-        "label": "Weekly schedule grid",
-        "description": "A day/week grid of hour rows with the added tasks as coloured blocks, each labelled with its name and duration; the grid can be exported as PNG or PDF or printed."
+        "label": "Schedule",
+        "description": "按分钟定位的 [data-block] 显示名称和起止，支持拖放、移除、打印、完整 PDF 和 PNG。"
       },
       "acceptance": [
         {
-          "id": "add-basic",
+          "id": "draft-report",
           "given": {
-            "task-name": "Report draft",
-            "tbp-dur": "90",
-            "block-color": "berry"
+            "task": "Draft report",
+            "duration": "90",
+            "colour": "blue",
+            "start": "09:00",
+            "view": "week"
           },
-          "expect": [
+          "expect": [],
+          "actions": [
             {
-              "kind": "contains",
-              "value": "Report draft"
+              "do": "click",
+              "target": "@primary"
             },
             {
-              "kind": "contains",
-              "value": "1.5 h"
+              "do": "assert-text",
+              "target": "[data-block]",
+              "contains": "Draft report"
             },
             {
-              "kind": "not-contains",
-              "value": "Sign in"
+              "do": "assert-text",
+              "target": "[data-block]",
+              "contains": "10:30"
+            },
+            {
+              "do": "download",
+              "target": "Export PDF",
+              "type": "pdf"
             }
           ]
         },
         {
-          "id": "week-grid",
+          "id": "replies",
           "given": {
-            "task-name": "Inbox sweep",
-            "tbp-dur": "30",
-            "block-color": "pine"
+            "task": "Client replies",
+            "duration": "30",
+            "colour": "green",
+            "start": "11:00",
+            "view": "day"
           },
-          "expect": [
+          "expect": [],
+          "actions": [
             {
-              "kind": "contains",
-              "value": "Inbox sweep"
+              "do": "click",
+              "target": "@primary"
             },
             {
-              "kind": "contains",
-              "value": "30 min"
+              "do": "assert-text",
+              "target": "[data-block]",
+              "contains": "11:30"
             },
             {
-              "kind": "contains",
-              "value": "Mon"
+              "do": "download",
+              "target": "Export image",
+              "type": "png"
             }
           ]
         }
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "任务名、时长、颜色与网格位置只存在于访客浏览器，导出在本地生成，无注册无水印；免费层本机最多 3 套保存计划、3 套起始模板"
+      "privacyNote": "免费排程和导出在本机完成，不自动上传。"
     }
   ],
   "runtimeRequirements": {
@@ -895,25 +784,7 @@
   "demandSelectionHash": "ca5a4714d4d6fe10cb147debbbd7c079a1815f19407c1282acc6993eabcfe25d",
   "assetPlan": [
     {
-      "path": "/images/entities/price-row.svg",
-      "subject": "Price",
-      "purpose": "",
-      "alt": "Price",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "price-row",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/plans-row.svg",
+      "path": "/images/entities/saved-plans.svg",
       "subject": "Saved plans",
       "purpose": "",
       "alt": "Saved plans",
@@ -925,16 +796,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "plans-row",
+      "recordKey": "saved-plans",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/sync-row.svg",
-      "subject": "Cloud sync across devices",
+      "path": "/images/entities/printable-templates.svg",
+      "subject": "Printable templates",
       "purpose": "",
-      "alt": "Cloud sync across devices",
+      "alt": "Printable templates",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -943,16 +814,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "sync-row",
+      "recordKey": "printable-templates",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/templates-row.svg",
-      "subject": "Templates",
+      "path": "/images/entities/support.svg",
+      "subject": "Priority email support",
       "purpose": "",
-      "alt": "Templates",
+      "alt": "Priority email support",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -961,54 +832,22 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "templates-row",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/account-row.svg",
-      "subject": "Account needed",
-      "purpose": "",
-      "alt": "Account needed",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "account-row",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/support-row.svg",
-      "subject": "Support",
-      "purpose": "",
-      "alt": "Support",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "support-row",
+      "recordKey": "support",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     }
   ],
-  "recipeCss": ":root{\n  --background:#f6f4ee;\n  --surface:#ffffff;\n  --text:#23262b;\n  --accent:#993056;\n  --on-accent:#ffffff;\n  --secondary:#2e5f52;\n  --line:#d9d4c8;\n  --surface-alt:#fbfaf6;\n  --radius:10px;\n  --radius-inner:7px;\n}\nbody{background:var(--background);color:var(--text);font-family:'Albert Sans',system-ui,sans-serif;line-height:1.6;}\nh1,h2,h3{font-family:'Bitter',Georgia,serif;font-weight:600;color:var(--text);letter-spacing:-0.01em;}\na{color:var(--secondary);}\n.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-inner);}\n.ss-primary:hover{background:#7d2545;}\n.ss-primary[aria-disabled='true']{background:#e5c3d0;color:#8c5a6c;cursor:not-allowed;}\n.ss-secondary{text-decoration:underline;color:var(--secondary);}\n:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}\n \n.block-berry{background:#993056;color:#fff;}\n.block-pine{background:#2e5f52;color:#fff;}\n.block-slate{background:#3f4f61;color:#fff;}\n.block-ochre{background:#8a5d1d;color:#fff;}\n \n.week-grid{background:var(--surface);}\n.week-grid .hour-row{border-top:1px solid #e8e4da;}\n@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}",
+  "recipeCss": ":root{--background:#f8eff2;--surface:#ffffff;--surface-alt:#f4dce5;--text:#23262b;--accent:#993056;--secondary:#2e5f52;--on-accent:#ffffff;--line:#816773;--radius:10px}body{background:var(--background);color:var(--text);font-family:'Albert Sans',sans-serif;line-height:1.6}h1,h2,h3{font-family:Bitter,serif;font-weight:600}a,.ss-secondary{color:var(--secondary);text-decoration:underline}.ss-tool{background:white;border-radius:10px}.ss-primary{background:#993056;color:white;border-radius:7px}.ss-primary:hover{background:#792040}.ss-primary:active{background:#56122c}.ss-primary[aria-disabled=true],button:disabled{background:#e5bacc;color:#572338}input,select{background:white;color:#23262b;border:1px solid #816773;border-radius:7px}input:hover,select:hover{background-color:#fae8ee}:focus-visible{outline:3px solid #993056;outline-offset:2px}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
     "executableCapabilityIds": [
-      "contact-message",
-      "weekly-time-block-planner"
+      "planner"
     ],
     "authE2E": false,
     "billingE2E": false,
@@ -1022,7 +861,7 @@
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "Product",
+      "title": "Planning",
       "links": [
         {
           "label": "Planner",
@@ -1033,42 +872,42 @@
           "href": "/pricing/"
         },
         {
+          "label": "Time Blocking Guide",
+          "href": "/time-blocking-guide/"
+        },
+        {
           "label": "Contact",
           "href": "/contact/"
         }
       ]
     },
     {
-      "title": "Legal",
+      "title": "Policies",
       "links": [
         {
-          "label": "Privacy Policy",
+          "label": "Privacy",
           "href": "/privacy/"
         },
         {
-          "label": "Terms of Service",
+          "label": "Terms",
           "href": "/terms/"
         },
         {
-          "label": "Cookie Policy",
+          "label": "Cookies",
           "href": "/cookies/"
         },
         {
-          "label": "Refund Policy",
+          "label": "Refunds",
           "href": "/refund/"
         }
       ]
     }
   ],
-  "footerNote": "Time Blocking Planner is an independent site, run by its owner, and is not affiliated with any of the planning apps it may mention by name. Plans you make without an account stay in your own browser.",
-  "attribution": false,
-  "contactEmail": "hello@timeblockingplanner.xyz",
+  "footerNote": "Time Blocking Planner is independently run and is not affiliated with Google.",
   "freeFirstLaunch": {
-    "reason": "no_domain",
+    "reason": "accounts_missing",
     "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "live_payment_keys"
+      "google_sign_in"
     ],
     "reviewPricing": true
   },

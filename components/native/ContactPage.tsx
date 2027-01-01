@@ -32,8 +32,8 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
         }),
       });
       if (!response.ok) throw new Error(`status ${response.status}`);
-      const body = (await response.json()) as { ok?: boolean };
-      if (body.ok !== true) throw new Error("not stored");
+      const body = (await response.json()) as { ok?: boolean; stored?: boolean };
+      if (body.ok !== true || body.stored !== true) throw new Error("not stored");
       setState("stored");
       form.reset();
     } catch {
@@ -55,6 +55,7 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
       <SkipLink href="#main" />
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="ss-doc ss-contact">
+        <article>
         <header className="ss-doc-head">
           <h1>{content.h1}</h1>
           <Prose text={content.heroText} className="ss-lede" />
@@ -115,6 +116,7 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
             )}
           </Section>
         ))}
+        </article>
       </main>
       <SiteFooter config={config} />
     </>

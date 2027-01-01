@@ -16,6 +16,7 @@ export function GuidePage({ route, content, config }: NativeRouteProps) {
       <SkipLink href="#main" />
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="ss-doc">
+        <article>
         <header className="ss-doc-head">
           <h1>{content.h1}</h1>
           <p className="ss-lede">To time block, put fixed commitments on your week first, give each priority a start and end time, then leave space between tasks. <a href="/">Open the editable planner</a> to try it without connecting a calendar or signing up.</p>
@@ -86,7 +87,7 @@ export function GuidePage({ route, content, config }: NativeRouteProps) {
           );
         })}
         {(content.faq ?? []).length > 0 && (
-          <Section id="faq" title="Questions" band>
+          <Section id="answers" title="Questions" band>
             <Faq items={content.faq ?? []} />
           </Section>
         )}
@@ -102,6 +103,7 @@ export function GuidePage({ route, content, config }: NativeRouteProps) {
             </a>
           )}
         </div>
+        </article>
       </main>
       <SiteFooter config={config} />
     </>

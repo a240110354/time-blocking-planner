@@ -12,6 +12,7 @@ export function DocPage({ route, content, config }: NativeRouteProps) {
       <SkipLink href="#main" />
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="ss-doc">
+        <article>
         <header className="ss-doc-head">
           <h1>{content.h1}</h1>
           <Prose text={content.heroText} className="ss-lede" />
@@ -27,10 +28,11 @@ export function DocPage({ route, content, config }: NativeRouteProps) {
           </Section>
         ))}
         {hasFaq && (
-          <Section id="faq" title="Questions" band>
+          <Section id="answers" title="Questions" band>
             <Faq items={content.faq ?? []} />
           </Section>
         )}
+        </article>
       </main>
       <SiteFooter config={config} />
     </>

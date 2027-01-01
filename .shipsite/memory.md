@@ -14,6 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
+- 2026-12-29 · 可选 Google 登录须复用 AccountArea，免费版暂缓开放；仅绑定且真实授权验收通过并启用后展示。 — why: 桥接开启不代表客户端就绪；Google 登记桥接主机 /google/callback，而非本站接收桥接的 /api/auth/google/callback。 (from run_5258abfc-870)
 - 2026-12-25 · Site domain chosen: time-block-planner.com (RDAP-verified unregistered; best keyword match for "time blocking planner"). Cloudflare zone added (pending, id ff4fffd595c8a750e091d893fedb37d7, SSL strict / Always HTTPS / TL — why: Owner request B1: find an unregistered keyword domain and set it as the site's domain; domain rule says bind only when the zone is active, so the URL var must wait for activation or production would 301 to a dead host. (from run_7f143b28-1d7)
 
 ## Open issues

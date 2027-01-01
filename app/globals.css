@@ -35,7 +35,7 @@
   --weekend: #f4f1e9;
   --block-berry: #993056;
   --block-pine: #2e5f52;
-  --block-slate: #52606d;
+  --block-slate: #315d96;
   --block-ochre: #9c6b1a;
 }
 
@@ -406,7 +406,9 @@ a:hover { color: var(--accent); }
 .block[data-selected="true"] { outline: 2px solid var(--text); outline-offset: 1px; }
 .block .b-name { display: block; overflow-wrap: anywhere; }
 .block .b-time { display: block; font-weight: 400; opacity: 0.85; font-size: 13px; white-space: nowrap; }
-.block-compact .b-time { display: none; }
+.grid-scroll:not(.day-wrap) .block-compact .b-time { display: none; }
+.day-wrap .block-compact { display: flex; align-items: center; gap: 8px; padding-block: 0; }
+.day-wrap .block-compact .b-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .block-berry { background: var(--block-berry); }
 .block-pine { background: var(--block-pine); }
 .block-slate { background: var(--block-slate); }
@@ -505,3 +507,10 @@ a:hover { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Reading rhythm on the paper surface. */
+.ss-doc article p { max-inline-size: 80ch; }
+.ss-doc .ss-faq, .ss-doc details.ss-faq-item, .ss-pricing article.ss-plan { border: none; }
+.ss-doc details.ss-faq-item { padding-inline: 1.25rem; margin-block: .5rem; background: #fff; border-radius: 14px; }
+.ss-doc details.ss-faq-item[open] { background: #fbe0e8; }
+.ss-doc details.ss-faq-item summary:hover { color: #902047; }

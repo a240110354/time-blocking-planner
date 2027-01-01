@@ -1,113 +1,197 @@
 {
-  "title": "How to Time Block: Step-by-Step Guide for Beginners",
-  "description": "Learn how to time block step by step: list tasks, estimate durations, build your time block schedule on a weekly grid, and print your first plan with the free planner.",
-  "h1": "How to Time Block: A Step-by-Step Guide for Beginners",
-  "heroText": "Time blocking is simple: instead of working from a list of tasks, you give each task a place on your weekly schedule. This guide walks you through your first plan step by step — and the planner on the homepage is open and ready the whole way, no sign-up needed.",
+  "title": "How to Time Block: A Practical Guide | Time Blocking Planner",
+  "description": "Learn how to time block with a worked schedule, a method for handling interruptions, and practical fixes for plans that run over.",
+  "h1": "Time Blocking Guide: How to Time Block",
+  "heroText": "Here’s how to time block: give each priority a place on your calendar, then check whether the work fits around commitments you can’t move. Try the example below with an ordinary workday. You can build your own plan without signing in.",
   "ctas": [
     {
-      "label": "Open the planner",
+      "label": "Build my schedule",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "See the plans",
-      "href": "/pricing/",
-      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "what-is-time-blocking",
-      "title": "What is time blocking?",
-      "body": "Time blocking is a planning method where every task you intend to do gets assigned to a specific block of hours on your calendar, instead of living as a line on a to-do list. A to-do list tells you what to do; a time block schedule tells you what to do and when you'll actually do it. That second half is what makes the plan realistic: three tasks that each need two hours don't fit in a two-hour afternoon, and a list hides that while a schedule makes it obvious.\n\nIt's worth separating time blocking from a close cousin, time boxing. Time boxing puts a fixed limit around one task — \"write the report, stop after 90 minutes no matter what\" — and uses the limit to control perfectionism. Time blocking assigns tasks to hours across your week and uses the schedule to protect focus. Most people end up using both: blocks on the grid, with a boxing mindset inside the ones that tend to overrun."
-    },
-    {
-      "id": "steps-to-time-block",
-      "title": "Steps to time block your week",
-      "body": "The whole method fits in three steps. Do them in one sitting — ten to fifteen minutes is plenty once you've done it a couple of times.",
+      "id": "what-is",
+      "title": "What a block does",
+      "body": "A time block schedule answers a question a task list leaves open: when will you do the work? A block claims a specific interval and tells you what belongs in it.",
       "items": [
         {
-          "title": "1. List the week's tasks",
-          "body": "Write down everything you want to get done this week: work projects, errands, study sessions, admin, the things you always forget until Friday. Don't order or prioritise yet — just get the full list out of your head and onto paper or into the planner."
+          "title": "Make the trade-off visible",
+          "body": "A list can hold six errands without showing that the post office closes before your last meeting ends. On a calendar, you can see that conflict and move the errand to lunch."
         },
         {
-          "title": "2. Estimate each task's duration",
-          "body": "Give every task a realistic length. It helps to work in standard block sizes — 15, 30, 45, 60, 90, 120 or 180 minutes — because they snap cleanly onto a grid and stop you from inventing a precise-sounding 37 minutes you can't defend. When in doubt, round up: your first estimates will be optimistic more often than not."
+          "title": "Choose a planning horizon",
+          "body": "Use a weekly planner template when the question is which day has room for a project. Use a day plan when the question is what will fit between a morning appointment and school pickup."
         },
         {
-          "title": "3. Place each task into a block on a weekly schedule grid",
-          "body": "Now put each task into a block on your week. The one rule worth following here: match deep work to your best focus hours. If your mind is sharpest at 9 a.m., that's where the writing, coding or studying goes — not email. Shallow tasks (admin, replies, tidying) fill the lower-energy stretches. Colour-coding by category — work, personal, study — makes the shape of the week readable at a glance."
+          "title": "Give a block a finish line",
+          "body": "Name the work so you can tell when it is done. For a report, ‘check five totals against invoices’ is a clearer assignment than ‘finance,’ particularly when you return after a break."
+        },
+        {
+          "title": "Group work with the same setup",
+          "body": "Task batching means doing similar tasks together. Put invoice approvals and receipt checks in one slot if both use the same records. Keep a sensitive client reply separate if it needs uninterrupted thought."
+        },
+        {
+          "title": "Decide what happens at the bell",
+          "body": "A time box sets a limit on how long you spend. For example, give yourself twenty minutes to collect references, then choose from what you have rather than letting research take the whole afternoon."
+        },
+        {
+          "title": "Give waiting its own label",
+          "body": "Mark dependencies separately from work you can start. If a colleague has not sent the figures, schedule the request you can make today. Put the calculation after the expected reply, not before it."
         }
       ]
     },
     {
-      "id": "buffer-blocks",
-      "title": "Leave buffer blocks between tasks",
-      "body": "The mistake that breaks most first schedules is packing blocks back to back with no space between them. Real weeks contain interruptions: a call runs long, a task is harder than expected, someone needs something now. Without gaps, the first overrun pushes every later block late, and by Wednesday the schedule is fiction.\n\nSo leave unassigned gaps between blocks — fifteen to thirty minutes is usually enough. A buffer absorbs an overrun in one place instead of letting it cascade through the whole week. And when a block does overrun its edges, move it to a buffer or an open slot rather than deleting it. Deleting feels tidy but throws the work away; moving keeps the commitment alive, just rescheduled. The grid in the planner makes that a drag, not a rewrite."
-    },
-    {
-      "id": "weekly-review",
-      "title": "The weekly review: close the loop",
-      "body": "Time blocking gets better fast if you spend five minutes at the end of each week looking back. Three questions are enough:\n\nWhat actually finished? Anything still open carries into next week's task list — that's normal, not failure.\n\nWhich block lengths were wrong? If \"answer emails\" consistently ate ninety minutes when you gave it thirty, next week's estimate should say ninety.\n\nWhich hours worked? If your afternoon deep work blocks kept sliding, stop scheduling deep work in the afternoon.\n\nThen reuse the structure. Most weeks resemble the last one, so instead of starting from an empty grid, keep last week's skeleton — the recurring blocks, the buffers, the rhythm — and only move what changed. That reuse is what turns time blocking from a fresh exercise every Sunday into a habit that costs you minutes."
-    },
-    {
-      "id": "common-mistakes",
-      "title": "Common time blocking mistakes",
-      "body": "Every beginner makes some version of these. Spotting them early saves a lot of abandoned schedules.",
-      "items": [
+      "id": "steps",
+      "title": "Build a sample day",
+      "body": "Start with a day that already has one appointment and one deliverable. Use this example to work out how to time block a morning when both have to fit.",
+      "steps": [
         {
-          "title": "Underestimating task durations",
-          "body": "Almost everyone plans tasks at the time they'd take if nothing went wrong. Round up, check against last week's review, and let the buffers absorb the difference."
+          "title": "Put down the fixed commitment",
+          "body": "Suppose a client call runs from 10:30 to 11:00 and a proposal is due at noon. Mark the call first. Include setup time if you need to find the brief and join from another room."
         },
         {
-          "title": "No buffers",
-          "body": "A fully packed schedule has no room to be late. One overrun cascades into everything after it, and the plan collapses by mid-morning."
+          "title": "Estimate the work in pieces",
+          "body": "Break the proposal into an outline, a draft and a check. Set aside 9:00 to 9:20 to outline it, 9:20 to 10:15 to draft it and 11:15 to 11:45 to check and send it."
         },
         {
-          "title": "Blocking every hour",
-          "body": "Scheduling all waking hours including lunch, breaks and evenings produces a schedule that's technically complete and practically impossible. Blocks are for work, not for existing."
+          "title": "Reserve the handoff",
+          "body": "Keep 10:15 to 10:30 for closing the draft and opening the call notes. After the call, use the gap before 11:15 to record decisions while they are fresh. Neither gap assumes you can draft and listen at once."
         },
         {
-          "title": "Never reviewing",
-          "body": "Without the weekly review, the same wrong estimates repeat every week. The five-minute look-back is what makes the system learn."
+          "title": "Read the plan from top to bottom",
+          "body": "Compare the final send time with the noon deadline. If someone else must approve the proposal, schedule that review before the send window or agree on a later deadline before promising delivery."
         },
         {
-          "title": "Treating the schedule as fixed",
-          "body": "The schedule is a plan, not a contract. When reality interrupts, move the block to a buffer or another slot. A plan you adjust is still a plan; one you abandon isn't."
+          "title": "Keep a usable copy",
+          "body": "For a printable schedule, check that the block names make sense without the task list beside them. If you carry the page to a shared room, replace client names with short labels you recognize."
+        },
+        {
+          "title": "Close the loop",
+          "body": "At the end of the morning, write down when the proposal actually went out. If the final check needed longer than planned, note whether you were debugging a calculation or waiting for someone to reply."
         }
       ]
     },
     {
-      "id": "cal-newport",
-      "title": "The Cal Newport method",
-      "body": "Time blocking in its current form is closely associated with Cal Newport, the computer science professor and author who has practised and written about the method for years. His version is deliberately simple: plan your hours on a page, hour by hour, assigning each block a task — and when the plan meets reality, redraw it rather than giving up on it. He treats the schedule as a living document, updated several times a day if needed, which is the same move-block-don't-delete principle described above.\n\nNewport's other contribution is the idea the method exists to serve: deep work — long, undistracted stretches on demanding tasks. Hour-by-hour scheduling is how deep work actually survives a busy week, because a protected block on the calendar is much harder to erode than an intention on a list. If you read his writing and want to try it, the weekly grid here is built for exactly that loop: schedule the week, protect the deep blocks, adjust as the days unfold."
+      "id": "cal-newport-method",
+      "title": "Cal Newport’s method",
+      "body": "In [Cal Newport’s account of his paper method](https://calnewport.com/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/), the left column holds the hours and assignments, while the right holds notes and corrections. The plan can change without erasing what came before.",
+      "steps": [
+        {
+          "title": "Consult more than the inbox",
+          "body": "Newport describes looking at task lists, calendars and planning notes when preparing the next day. Try bringing a project deadline into that review so a piece of longer-term work gets scheduled before the newest request takes over."
+        },
+        {
+          "title": "Protect focus time with a boundary",
+          "body": "Before beginning a demanding block, decide which channel is reserved for urgent interruptions. If a teammate may need you for an incident, agree on that channel rather than checking every conversation while you work."
+        },
+        {
+          "title": "Plan for reactive work",
+          "body": "Newport suggests giving unpredictable work its own period, with a fallback task if things are quiet. For a support shift, handle incoming tickets first and use spare time to update one help article."
+        },
+        {
+          "title": "Revise what remains",
+          "body": "When an urgent call takes half an hour, redraw the rest of the day starting from the current time. If the next fixed commitment cannot move, move a flexible assignment rather than compressing every remaining block."
+        }
+      ]
     },
     {
-      "id": "worked-example",
-      "title": "Worked example: your first plan, start to finish",
-      "body": "Here's the whole method run through the planner on the homepage. It takes a few minutes, and you can follow along as you read.\n\nOpen the homepage grid — nothing to sign up, the planner is the first thing on the page. Say your week holds three tasks: \"draft project outline\" (90 minutes), \"reply to emails\" (45 minutes) and \"grocery run\" (30 minutes).\n\nAdd the first task: create a block, name it \"draft project outline\", pick a 90-minute duration and a colour for your work category. Drag it onto Tuesday morning at your sharpest hour — the deep work goes where your focus is best. Blocks drop snapped to 15 minutes, so the edges land cleanly on the grid without fiddling.\n\nPlace the other two the same way: \"reply to emails\" as a 45-minute block in a lower-energy afternoon slot, \"grocery run\" as 30 minutes near the end of a day. Leave gaps between them — those are your buffers.\n\nNow check it behaves the way a real week will:\n\nAdd a 45-minute block for something new that came up midweek, and confirm it snaps in cleanly.\n\nDrag it to another day — this is the move-don't-delete habit from the buffer section, and it's one gesture.\n\nShorten it to 30 minutes when the task turns out smaller than you thought. Estimates get corrected right on the grid, not rewritten.\n\nWhen the week looks right, print it or export it as a PDF or a PNG — a clean copy for your desk, or a file to keep. That's the full loop: list, estimate, place, adjust, take it with you. Your second week starts from this structure, not from zero."
+      "id": "mistakes",
+      "title": "Fix common planning errors",
+      "body": "When a block fails, identify what made it hard to use before changing next week’s plan. These fixes address different problems.",
+      "items": [
+        {
+          "title": "One color per project",
+          "body": "If every project has its own color, the calendar may hide the difference between appointments and movable work. Use color for that distinction instead, and put the project name in the block text."
+        },
+        {
+          "title": "All large tasks in the morning",
+          "body": "Use your own work pattern, not someone else’s. If your morning is shared with customers and your afternoons are quieter, place the reading or writing that needs sustained attention after the customer window."
+        },
+        {
+          "title": "Invisible work at the end",
+          "body": "A piece of work can be finished but not handed over. For a design review, reserve time to package the files and list open questions; otherwise the next person may not know what to review."
+        },
+        {
+          "title": "Leaving no stopping cue",
+          "body": "Set an end-of-day block to write down the next action on a live task. Leave a note such as ‘compare April and May totals’ so you can resume without reopening every tab."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Time blocking questions",
+      "body": "If you share a schedule with other people, agree which version is current before anyone uses it to book time."
     }
   ],
   "faq": [
     {
-      "question": "How long should time blocks be?",
-      "answer": "Long enough for real progress, short enough to stay honest. In practice most tasks fit standard sizes of 15, 30, 45, 60, 90, 120 or 180 minutes. Deep work blocks do best at 90 minutes or more; shallow tasks like email suit 30 to 45. Whatever you choose, round up your estimate and let the buffers absorb the difference."
+      "question": "Can I plan around a rotating shift?",
+      "answer": "Yes. Use the start of each shift as the anchor instead of assuming every day starts at the same hour. For an evening shift, place an errand before your commute if the shop will be closed afterward."
     },
     {
-      "question": "Should I time block every hour of the day?",
-      "answer": "No. Blocking every waking hour — meals, breaks, evenings — produces a schedule that breaks at the first interruption and feels like a cage. Block the working hours, leave meals, breaks and breathing room unassigned, and keep buffers between blocks."
+      "question": "What if two people need the same workspace?",
+      "answer": "Agree on the shared slot before entering it in either personal plan. For example, if both people need a quiet room, reserve it for the call with a fixed start and give the other person a separate room or time."
     },
     {
-      "question": "Is daily or weekly time blocking better?",
-      "answer": "For most people, weekly. Planning the whole week shows the big rocks get hours before the small tasks eat them, and it costs one sitting instead of five. Daily planning suits you if your days genuinely differ — shift work, client days — or as a short mid-week adjustment of the weekly plan. The weekly grid here handles both: plan the week, then drag blocks within it as each day develops."
+      "question": "Where can I check paid plan details?",
+      "answer": "Check [plans and pricing](/pricing/) for what each paid option includes. For questions about an existing charge or renewal, read the [refund policy](/refund/) before deciding whether to ask for a refund or stop future billing."
     },
     {
-      "question": "How does a complete beginner start time blocking?",
-      "answer": "Small. Pick tomorrow, list three to five real tasks, give each an honest duration, and place them on the grid around the meetings and commitments you already have — with gaps between them. Run the day, move what overruns instead of deleting it, and at the week's end check which estimates were wrong. One week of that teaches more than any guide, including this one."
-    },
-    {
-      "question": "What happens when a task takes longer than its block?",
-      "answer": "Move, don't delete. Slide the overrun into the buffer after it, or drag the block to a later open slot on another day. The buffers exist precisely so one overrun stays one overrun; adjusting the block keeps the work scheduled instead of quietly dropping it."
+      "question": "How do I report a problem with the planner?",
+      "answer": "Use the [contact form](/contact/) and describe the step where the problem happened. Include the browser and whether you were working with a day or a week. Check the [privacy policy](/privacy/) before including any personal details from your schedule."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Time Blocking Guide: How to Time Block",
+        "url": "https://timeblockingplanner.xyz/time-blocking-guide/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Time Blocking Planner"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I plan around a rotating shift?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Use the start of each shift as the anchor instead of assuming every day starts at the same hour. For an evening shift, place an errand before your commute if the shop will be closed afterward."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if two people need the same workspace?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Agree on the shared slot before entering it in either personal plan. For example, if both people need a quiet room, reserve it for the call with a fixed start and give the other person a separate room or time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I check paid plan details?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check plans and pricing for what each paid option includes. For questions about an existing charge or renewal, read the refund policy before deciding whether to ask for a refund or stop future billing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I report a problem with the planner?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the contact form and describe the step where the problem happened. Include the browser and whether you were working with a day or a week. Check the privacy policy before including any personal details from your schedule."
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

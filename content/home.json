@@ -1,166 +1,119 @@
 {
-  "title": "Time Blocking Planner – Free Online Weekly Planner, No Sign-Up",
-  "description": "A free online time blocking planner: add tasks, drag blocks onto a weekly schedule grid, then print or export as PDF or image. No sign-up, no watermark.",
+  "title": "Time Blocking Planner – Free Weekly and Daily Schedule",
+  "description": "Use Time Blocking Planner to build a free weekly or daily schedule in your browser. Print or export it as a PDF or image, with no account or watermark.",
   "h1": "Time Blocking Planner",
-  "heroText": "The planner below opens with a real, editable example week — drag any block to make it yours.",
-  "ctas": [
-    {
-      "label": "Add a task to your week",
-      "href": "/",
-      "primary": true
-    },
-    {
-      "label": "See what Pro adds",
-      "href": "/pricing/",
-      "primary": false
-    }
-  ],
+  "heroText": "Build a free weekly or daily schedule in your browser. Print it or export it as a PDF or image, without an account or watermark.",
+  "ctas": [],
   "sections": [
     {
-      "id": "template-example",
-      "title": "This week's template example: a real, editable example week",
-      "body": "This is a time blocking planner template, not a screenshot: it is the exact week the planner opens with — ten blocks placed where a working week actually needs them, including a deliberate Wednesday overlap you can watch sit side by side in one day column. Scroll up to [the planner](#tool), drag any block, and the template becomes your week to edit."
-    },
-    {
-      "id": "three-steps",
-      "title": "Three steps to use the template",
-      "body": "Why blocks, gaps and a weekly review matter is the [step-by-step guide](/time-blocking-guide/)'s job — it walks the whole method. Here, the template takes three moves:",
+      "id": "how-it-works",
+      "title": "Build your schedule",
+      "body": "Start with the weekly schedule grid when work spans several days. For daily time blocking, focus on an hour by hour schedule for one day.",
       "steps": [
         {
-          "title": "Open the template",
-          "body": "The planner at the top of the page already holds the example week — nothing to set up or import."
+          "title": "Name the work",
+          "body": "Add a task with a name, duration and colour. For a sample Monday, make a blue 90-minute block called Draft report and a green 30-minute block called Client replies."
         },
         {
-          "title": "Make it yours",
-          "body": "Drag blocks to another day or hour (drops snap to 15 minutes), rename tasks, and change a block's length with the chips or the arrow keys."
+          "title": "Give each task a slot",
+          "body": "Drag Draft report to 9:00 a.m. and Client replies to 11:00 a.m. The gap between the two blocks shows how much room you have for follow-up or an interruption."
         },
         {
-          "title": "Keep it or start over",
-          "body": "Save the week as a named plan in this browser (up to 3), or Clear schedule and rebuild from an empty grid — Undo brings the template straight back."
-        }
-      ]
-    },
-    {
-      "id": "print-export",
-      "title": "Print and export your week plan",
-      "body": "A time blocking planner only earns its keep once the plan leaves the screen — on paper, in a PDF, or as an image. When the week looks right:",
-      "steps": [
-        {
-          "title": "Print the week",
-          "body": "Print straight onto paper from the browser; day view prints just that one day."
-        },
-        {
-          "title": "Export as PDF",
-          "body": "One file with the whole week, ready to share or file."
-        },
-        {
-          "title": "Export as PNG",
-          "body": "An image of the grid for chats, docs or your notes app."
+          "title": "Check the handoff",
+          "body": "Add a deadline as its own block, then look for the work that has to happen before it. The [time blocking guide](/time-blocking-guide/) shows how to plan around other fixed commitments."
         }
       ]
     },
     {
       "id": "limits",
-      "title": "What is free — and what Pro adds",
-      "body": "The whole job above is free: no account, no watermark, no export limits, and nothing you enter leaves your browser. What the free tier keeps is bounded: up to 3 saved plans (named snapshots of a week, stored in this browser) and the 3 starter templates — Weekly reset, Deep-work day and Admin day. [Pro](/pricing/) is for plans that follow you: cloud sync across devices, up to 100 saved plans and the full library of 40+ printable time-block templates."
+      "title": "What free keeps",
+      "body": "Free keeps up to 3 saved plans in this browser and includes 3 starter templates. See [plan options](/pricing/) if you need to pick up a saved schedule on another device.",
+      "items": [
+        {
+          "title": "Keep a separate copy",
+          "body": "Clearing site data can remove your saved plans. Save an export outside the browser before clearing that data; see the [privacy policy](/privacy/) for how plans are handled."
+        }
+      ]
     },
     {
       "id": "faq",
-      "title": "Questions about time blocking",
-      "body": "Short answers to the questions people bring to a planner like this."
+      "title": "Time blocking questions",
+      "body": "Start with the part of your schedule that causes the most trouble: tasks that run long, interruptions, or work that keeps getting moved."
     },
     {
       "id": "start",
-      "title": "Back to the planner and start this week",
-      "body": "The template week is still sitting on the grid at the top of the page. Open the time blocking planner, drag your first block into place, then print the week."
+      "title": "Build a schedule",
+      "body": "Give your next task a place on the grid."
     }
   ],
   "faq": [
     {
-      "question": "What is time blocking, exactly?",
-      "answer": "Time blocking means giving every task its own slot on a calendar-style grid, so the day is a plan instead of a to-do list. Cal Newport, who writes about deep work, plans his week this way. This planner does the same job in the browser: you decide what gets which hour, then print or export the plan. More on the method: [Cal Newport's Wikipedia page](https://en.wikipedia.org/wiki/Cal_Newport). If you are starting from scratch, the [step-by-step guide](/time-blocking-guide/) walks through the method in order."
+      "question": "What is time blocking?",
+      "answer": "Time blocking means assigning work to a period on your schedule instead of leaving it on a list. In [Cal Newport’s example](https://calnewport.com/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/), each period has an assignment, with room on the page to revise it when plans change."
     },
     {
-      "question": "How is time boxing different from time blocking?",
-      "answer": "The two words are often used interchangeably, but time boxing puts a fixed time limit around one task — 'write the outline, 45 minutes, then stop' — while time blocking arranges all your tasks into the week's slots. In practice you use both: block the week first, then treat each block as its own box and stop when its time runs out."
+      "question": "How does time boxing differ?",
+      "answer": "Time boxing sets a stopping point. If you give an email draft 20 minutes, stop at the end of that period and decide what still needs attention rather than letting it run into the next task."
     },
     {
-      "question": "Do I need an account to use the planner?",
-      "answer": "No. The planner works the moment the page loads, and no sign-up is asked for at any step. Plans you save stay in this browser on your device, up to 3 of them; they are not uploaded, and another browser or device cannot see them. If your plans should follow you, that is what the Pro plan adds — see [what the plans include](/pricing/). Details on what the site stores are in the [privacy policy](/privacy/)."
+      "question": "Where should I put deep work?",
+      "answer": "Start with a stretch when interruptions are least likely. Put work that needs concentration there, and group quick replies in a separate period so you have fewer reasons to break away."
     },
     {
-      "question": "How is this different from paid planning apps?",
-      "answer": "The big paid planners sell AI scheduling, calendar integrations and team features, and they charge monthly subscriptions, most around $17–34 per seat ([Sunsama's pricing page](https://www.sunsama.com/pricing), read December 2025). This site does one job: it helps you lay out a week or a day and hands you a printable plan. If that is the job you came for, the free tier already finishes it; [the pricing page](/pricing/) shows what a paid plan would add."
-    },
-    {
-      "question": "Something in the planner looks wrong — what do I do?",
-      "answer": "Write to us through the [contact form](/contact/) and include what you did, what you expected and what you got — for example the block duration you set and where the block landed on the grid. Small tools improve fastest from exact reports like that, and every message is read."
+      "question": "What if my day is unpredictable?",
+      "answer": "Reserve a period for incoming work without naming each request in advance. If nothing arrives, use the time for a small task you can set aside easily."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
+    "@type": null,
+    "name": null,
+    "url": null,
+    "offers": null,
     "@graph": [
       {
         "@type": "SoftwareApplication",
         "name": "Time Blocking Planner",
-        "applicationCategory": "ProductivityApplication",
-        "operatingSystem": "Web browser",
-        "description": "Free online time blocking planner: build a weekly or daily schedule, drag task blocks onto the grid, and print or export as PDF or image.",
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "Free",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Pro",
-            "price": "6.00",
-            "priceCurrency": "USD",
-            "category": "monthly subscription"
-          },
-          {
-            "@type": "Offer",
-            "name": "Pro (yearly)",
-            "price": "59.00",
-            "priceCurrency": "USD",
-            "category": "yearly subscription"
-          },
-          {
-            "@type": "Offer",
-            "name": "Template Pack",
-            "price": "9.00",
-            "priceCurrency": "USD",
-            "category": "one-time purchase"
-          }
-        ]
+        "url": "https://timeblockingplanner.xyz/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is time blocking, exactly?",
+            "name": "What is time blocking?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Time blocking means giving every task its own slot on a calendar-style grid, so the day is a plan instead of a to-do list."
+              "text": "Time blocking means assigning work to a period on your schedule instead of leaving it on a list. In Cal Newport’s example, each period has an assignment, with room on the page to revise it when plans change."
             }
           },
           {
             "@type": "Question",
-            "name": "How is time boxing different from time blocking?",
+            "name": "How does time boxing differ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Time boxing puts a fixed time limit around one task, while time blocking arranges all your tasks into the week's slots."
+              "text": "Time boxing sets a stopping point. If you give an email draft 20 minutes, stop at the end of that period and decide what still needs attention rather than letting it run into the next task."
             }
           },
           {
             "@type": "Question",
-            "name": "Do I need an account to use the planner?",
+            "name": "Where should I put deep work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The planner works the moment the page loads, and no sign-up is asked for at any step."
+              "text": "Start with a stretch when interruptions are least likely. Put work that needs concentration there, and group quick replies in a separate period so you have fewer reasons to break away."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my day is unpredictable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reserve a period for incoming work without naming each request in advance. If nothing arrives, use the time for a small task you can set aside easily."
             }
           }
         ]

@@ -1,24 +1,34 @@
 {
-  "title": "Privacy Policy – Time Blocking Planner",
-  "description": "What the Time Blocking Planner stores: your plan data stays in your browser unless you save it to an account, and the site runs no ad or tracking cookies.",
+  "title": "Privacy Policy — Time Blocking Planner",
+  "description": "Privacy Policy for Time Blocking Planner: data practices, commitments, and how to reach the operator.",
   "h1": "Privacy Policy",
-  "heroText": "Short version: your plans stay on your device unless you save them to a Pro account, and this site runs no ads and no tracking cookies.",
+  "heroText": "This page states the privacy policy for Time Blocking Planner. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "tool-data",
-      "title": "What the tool processes",
-      "body": "Everything you enter in the planner — task names, durations, colours, grid positions — is processed in your own browser and stays on your device. It is not uploaded while you plan, print or export, and it is kept only for the request unless you choose to save it. Saved free plans live in this browser's local storage; clearing your browser data removes them."
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser, or existing site backend for the paid tools that run on a server; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "account-data",
-      "title": "Accounts and payments",
-      "body": "If you sign in for Pro, the site keeps your account email so your synced plans can follow you between devices, plus the synced plan data itself. Payments go through a hosted checkout; the site never sees your card details, only the payment provider's record that a plan is paid. You can ask for your account data to be deleted any time through the [contact form](/contact/)."
+      "id": "processors",
+      "title": "Processors",
+      "body": "Who processes this data: the visitor's own browser, or existing site backend for the paid tools that run on a server handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
     },
     {
-      "id": "no-tracking",
-      "title": "No ads, no tracking",
-      "body": "The site sets no advertising or tracking cookies. Cookies are used only where strictly needed — a signed-in session. The [cookie policy](/cookies/) lists them."
+      "id": "retention",
+      "title": "Retention",
+      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it; Account email: while the account is open, then deleted on request; Payment details: held by the payment provider, never by this site. When that period ends, the data is deleted."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     },
     {
       "id": "your-files",
@@ -28,7 +38,8 @@
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Privacy Policy"
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "dateModified": "2026-12-30"
   }
 }

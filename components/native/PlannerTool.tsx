@@ -26,6 +26,7 @@ import {
   bumpExports,
 } from "@/lib/planner";
 import { exportPng, exportPdf, printPlanner } from "@/lib/planner-export";
+import { track } from "@/lib/shipsite-events";
 import { fill, type UiStrings } from "@/lib/ui-strings";
 
 const GUTTER = 66; // time-label column, px
@@ -44,7 +45,8 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
   const [selected, setSelected] = useState<string | null>(null);
   const [dragId, setDragId] = useState<string | null>(null);
   const [overCell, setOverCell] = useState<number | null>(null);
-  const [name, setName] = useState("");
+  const [name, setName] = useState("Project work");
+  const firstNameFocus = useRef(true);
   const [dur, setDur] = useState(60);
   const [colour, setColour] = useState<Colour>("berry");
   const [formError, setFormError] = useState<string | null>(null);
@@ -93,6 +95,8 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
     [clock24],
   );
 
+  const [startTime, setStartTime] = useState("");
+  const retry = useRef(false);
   const addTask = () => {
     const trimmed = name.trim();
     if (!trimmed) {
@@ -100,14 +104,28 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
       nameRef.current?.focus();
       return;
     }
-    const slot = findFreeSlot(tasks, dur);
+    const job = { capability: "planner", operation: "tool-spec", ...(retry.current ? { retry: true } : {}) };
+    track("task_start", job);
+    const [hours, minutes] = startTime.split(":").map(Number);
+    const start = hours * 60 + minutes;
+    if (!Number.isInteger(dur) || dur < 15 || dur > DAY_END - DAY_START || (startTime && (!/^\d{1,2}:[0-5]\d$/.test(startTime) || start < DAY_START || start + dur > DAY_END))) {
+      setFormError("Use at least 15 whole minutes and fit the task between 08:00 and 18:00 (HH:MM).");
+      track("task_error", { ...job, reason: "invalid_input" });
+      return;
+    }
+    const slot = startTime ? { day, start } : findFreeSlot(tasks, dur);
     if (!slot) {
+      retry.current = true;
+      track("task_error", { ...job, reason: "no_slot" });
       setFormError(strings.noSlotError);
       return;
     }
     const task: Task = { id: `t-${Date.now().toString(36)}-${Math.floor(Math.random() * 1e6).toString(36)}`, name: trimmed, colour, day: slot.day, start: slot.start, dur };
-    commit([...tasks, task]);
+    commit([task, ...tasks]);
+    retry.current = false;
+    track("task_complete", job);
     if (view === "day") setDay(slot.day);
+    setStartTime("");
     setName("");
     nameRef.current?.focus();
   };
@@ -196,7 +214,8 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
     try {
       if (kind === "png") await exportPng(tasks, clock24);
       else await exportPdf(tasks, clock24);
-      setExportsCount(bumpExports());
+      track("export", { capability: "planner", operation: "tool-spec", format: kind });
+      if (!sample) setExportsCount(bumpExports());
     } catch {
       setExportError(strings.exportFailed);
     } finally {
@@ -265,7 +284,8 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
       className="ss-tool"
       id="planner"
       aria-label={strings.toolLabel}
-      data-capability="weekly-time-block-planner"
+      data-shipsite-manual-tasks="true"
+      data-capability="planner"
       data-operation="tool-spec"
       data-state={state}
       data-error={errorCode}
@@ -280,10 +300,15 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
             <input
               id="task-name"
               name="task-name"
-              data-tool-input="task-name"
+              data-tool-input="task"
               type="text"
               ref={nameRef}
               value={name}
+              onFocus={(e) => {
+                if (!firstNameFocus.current) return;
+                firstNameFocus.current = false;
+                e.currentTarget.select();
+              }}
               placeholder={strings.taskNamePlaceholder}
               autoComplete="off"
               onChange={(e) => setName(e.target.value)}
@@ -295,29 +320,23 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
           <div className="ss-fields-pair">
             <div className="ss-field">
               <label className="ss-field-label" htmlFor="tbp-dur">
-                {strings.duration}
+                Minutes
               </label>
-              <select id="tbp-dur" name="tbp-dur" data-tool-input="tbp-dur" value={String(dur)} onChange={(e) => setDur(Number(e.target.value))}>
-                {DURATIONS.map((d) => (
-                  <option key={d} value={String(d)}>
-                    {formatDur(d)}
-                  </option>
-                ))}
-              </select>
+              <input id="tbp-dur" type="number" min={15} max={600} data-tool-input="duration" value={dur || ""} onChange={e => setDur(Number(e.target.value))} />
             </div>
             <div className="ss-field">
               <label className="ss-field-label" htmlFor="block-color">
                 {strings.colour}
               </label>
-              <select id="block-color" name="block-color" data-tool-input="block-color" value={colour} onChange={(e) => setColour(e.target.value as Colour)}>
-                {COLOURS.map((c) => (
-                  <option key={c} value={c}>
-                    {strings[c]}
-                  </option>
-                ))}
+              <select id="block-color" name="block-color" data-tool-input="colour" value={colour === "pine" ? "green" : colour === "slate" ? "blue" : colour} onChange={(e) => setColour(e.target.value === "green" ? "pine" : e.target.value === "blue" ? "slate" : e.target.value as Colour)}>
+                <option value="berry">Berry</option><option value="green">Green</option>
+                <option value="blue">Blue</option><option value="ochre">Ochre</option>
               </select>
             </div>
           </div>
+          <label className="ss-field-label">Start time
+            <input type="text" placeholder="Auto (HH:MM)" data-tool-input="start" value={startTime} onChange={e => setStartTime(e.target.value)} />
+          </label>
           <button type="button" className="ss-primary ss-tool-action" data-tool-action="primary" data-jtbd-action="add-task" onClick={addTask}>
             {strings.addTask}
           </button>
@@ -406,14 +425,9 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
             </div>
           )}
           <div className="grid-head">
-            <div className="view-toggle" role="group" aria-label={strings.viewLabel}>
-              <button type="button" aria-pressed={view === "week"} onClick={() => setView("week")}>
-                {strings.viewWeek}
-              </button>
-              <button type="button" aria-pressed={view === "day"} onClick={() => setView("day")}>
-                {strings.viewDay}
-              </button>
-            </div>
+            <select aria-label="View" data-tool-input="view" value={view} onChange={e => setView(e.target.value === "day" ? "day" : "week")}>
+              <option value="week">Week</option><option value="day">Day</option>
+            </select>
             <span className="grid-range">{view === "week" ? weekLabel : DAY_NAMES[day]}</span>
           </div>
           {view === "day" && (
@@ -482,6 +496,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
                   <button
                     key={t.id}
                     type="button"
+                    data-block={t.id}
                     className={`block block-${t.colour}${t.dur < 60 ? " block-compact" : ""}`}
                     style={blockStyle(t)}
                     draggable
@@ -540,7 +555,7 @@ export default function PlannerTool({ strings }: { strings: UiStrings }) {
       {/* ---- Export row ---- */}
       <div className="export-row">
         <button type="button" className="ss-secondary" aria-busy={busyExport === "png"} disabled={busyExport !== null} onClick={() => doExport("png")}>
-          {strings.exportPng}
+          Export image (PNG)
         </button>
         <button type="button" className="ss-secondary" aria-busy={busyExport === "pdf"} disabled={busyExport !== null} onClick={() => doExport("pdf")}>
           {strings.exportPdf}
